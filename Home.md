@@ -29,7 +29,6 @@ Each `{Virome}` can be divided into `connected components`, which are communitie
 
 ![Component](https://github.com/user-attachments/assets/2fc4c6d3-f5b4-4ecf-a724-1749ccd5647e)
 
-
 ### `{Eimeria Virome}` example
 
 The `45 run nodes` contain `30 virus nodes` with `107 detection edges`. These can be grouped into `6 components`
@@ -55,8 +54,37 @@ The size of the virus nodes are scaled by `Vrich`, for example the `5 / 6` obser
 
 ![Vrich scale](https://github.com/user-attachments/assets/fe7b826a-8126-4cdb-9a73-ef8449ad63e6)
 
-
 ### Virome Exact Score (`Vexact`)
+
+The `Vexact` score is the `-log10( p.value )` of a `Fisher's Exact Test` with `Bonferroni Correction` for multiple-testing.
+
+```
+{Virome}   is the sum observation of all i sOTU in given virome
+{Serratus} is the sum observation of all sOTU across all Serratus
+    
+N       : Count of all sOTU observations across {Virome}
+n_vir   : The observed ith sOTU count in {Virome} 
+n_out   : The observed ith sOTU count in {Serratus}, outside {V}
+n_total : The total count of ith sOTU observations
+    
+M       : Count of all sOTU observations across {Serratus}
+m_vir   : The sum of all non-ith sOTU in {Virome}
+m_out   : The sum of all non-{V} sOTU in {Serratus}
+m_total : The total count of all non-ith sOTU observations
+
+# Fisher's Exact Test
+FT <- fisher.test( rbind(  c( n_vir, m_vir ),
+                           c( n_out, m_out )) ,
+                   alternative = 'greater' )
+
+# Virome Exact Score
+v.exact <- -log10( min(1 ,  FT$p.value * n.tests) )
+
+  # IF Virome Exact is >100 or INF, set to 100
+      if ( v.exact > 100 ){
+        v.exact <- 100
+      }
+```
 
 ### Virome Rank (`Vrank`)
 
