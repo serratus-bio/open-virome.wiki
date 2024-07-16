@@ -30,7 +30,7 @@ Each `{Virome}` can be divided into `connected components`, which are communitie
 ![Component](https://github.com/user-attachments/assets/2fc4c6d3-f5b4-4ecf-a724-1749ccd5647e)
 
 
-### `{Eimeria Virome}`
+### `{Eimeria Virome}` example
 
 The `45 run nodes` contain `30 virus nodes` with `107 detection edges`. These can be grouped into `6 components`
 
@@ -38,7 +38,30 @@ The `45 run nodes` contain `30 virus nodes` with `107 detection edges`. These ca
 
 ![image](https://github.com/user-attachments/assets/f3ec45ba-e2ee-43b8-9da2-0c188d8a90b0)
 
- 
+## Quantifying Virus-Virome Specificity
+
+### Virome Enrichment (`Vrich`)
+
+For each `sOTU` the Virome Enrichment (`Vrich`) is the fraction of _all_ `sOTU` observations contained in the `{Virome}`. Ranges in values from `0.0 - 1.0`.
+
+```
+Vrich = 
+
+[ Number of times Virus occurs in {Virome} ]  / [ Number of times Virus occurs in all Datasets ]
+
+```
+
+The size of the virus nodes are scaled by `Vrich`, for example the `5 / 6` observations of `Eimeria stiedai RNA virus` and `2 / 1250` observations `Red Mite associated Cystovirus` yield `Vrich` values of `0.833` and `0.0016`, respectively.
+
+![Vrich scale](https://github.com/user-attachments/assets/fe7b826a-8126-4cdb-9a73-ef8449ad63e6)
+
+
+### Virome Exact Score (`Vexact`)
+
+### Virome Rank (`Vrank`)
+
+![image](https://github.com/user-attachments/assets/45dee398-6d70-4cd6-a3c9-bd3d51e53885)
+
 
 
 
