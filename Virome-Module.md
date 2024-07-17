@@ -14,7 +14,7 @@ The `{Virome}` can be represented as a `weighted`, `undirected`, `bipartite` gra
 
 - `Virus Node` (hexagon): `species-like Operational Taxonomic Units (sOTU)` of RNA viruses as defined in [`palmDB`](https://github.com/ababaian/palmdb)
 - `Run Node` (circle): sequencing `runs` constituting the`{Virome}`
-- `Edge` (solid line): a relationship indicating the run `contains` the virus
+- `Edge` (solid line): a contig within the `run`, with an `sOTU` identified on it
 - `Edge` (weight): thickness of the line is scaled by the viral contig 'read coverage'
 
 ![Virome Example](https://github.com/user-attachments/assets/3f824a68-89f7-4af6-aa0b-658d63364a82)
