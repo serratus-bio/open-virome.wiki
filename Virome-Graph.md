@@ -1,4 +1,4 @@
-### `{Virome}`
+## `{Virome}`
 
 For *Open Virome* we define a `{Virome}` as the collection of all viruses _associated_ with a set of sequencing datasets (called `runs`). Any shared run-property can unify the set of runs into a virome, and runs can belong to multiple viromes, for example
 
