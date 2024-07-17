@@ -12,10 +12,10 @@ For *Open Virome* we define a `{Virome}` as the collection of all viruses _assoc
 
 The `{Virome}` can be represented as a `weighted`, `undirected`, `bipartite` graph where:
 
-- Virus Node (hexagon): are virus `species-like Operational Taxonomic Units (sOTU)`, defined in (`palmDB`)[https://github.com/ababaian/palmdb]
-- Run Node (circle): are sequencing `runs` of the`{Virome}`
-- Edge (solid line): indicates the presence of the virus was detected within the run
-- Edge (weight): is a relative quantification measuring the abundance the virus in the run. Currently set as the read-coverage of the virus contig.
+- `Virus Node` (hexagon): `species-like Operational Taxonomic Units (sOTU)` of RNA viruses as defined in [`palmDB`](https://github.com/ababaian/palmdb)
+- `Run Node` (circle): sequencing `runs` constituting the`{Virome}`
+- `Edge` (solid line): a relationship indicating the run `contains` the virus
+- `Edge` (weight): thickness of the line is scaled by the viral contig 'read coverage'
 
 ![Virome Example](https://github.com/user-attachments/assets/3f824a68-89f7-4af6-aa0b-658d63364a82)
 
@@ -25,7 +25,7 @@ The displayed label on the Virome Graph will be the `taxonomic species` taken fr
 
 ### Virome Component
 
-Each `{Virome}` can be divided into `connected components`, which are communities of virus/runs which are joined by at least one edge. 
+Each `{Virome}` can be divided into [`connected components`](https://en.wikipedia.org/wiki/Connected_component_(graph_theory)), which are communities of virus/run nodes, joined by at least one edge. 
 
 ![Component](https://github.com/user-attachments/assets/2fc4c6d3-f5b4-4ecf-a724-1749ccd5647e)
 
