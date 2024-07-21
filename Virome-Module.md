@@ -33,13 +33,21 @@ Each `{Virome}` can be divided into [`connected components`](https://en.wikipedi
 
 ![Component](https://github.com/user-attachments/assets/2fc4c6d3-f5b4-4ecf-a724-1749ccd5647e)
 
-### `{Eimeria Virome}` example
+### Component Figures: `{Eimeria Virome}` example
 
-The `45 run nodes` contain `30 virus nodes` with `107 detection edges`. These can be grouped into `6 components`
+The `45 run nodes` contain `30 virus nodes` with `107 detection edges`. These can be grouped into `6 components` shown below as disjoint graphs.
 
 ![Eimeria Virome](https://github.com/user-attachments/assets/eadd7aa3-3c4f-47d2-b5ff-7c55dab931ff)
 
-![image](https://github.com/user-attachments/assets/f3ec45ba-e2ee-43b8-9da2-0c188d8a90b0)
+Consider an example with 10 nodes, you can have either (left) 8 viruses in 2 runs, or (right) 2 viruses in 8 runs with varying relationship density  (contig, edges) and expression (coverage, edge-weight). Component figures summarize these relationships.
+
+![10-node examples](https://github.com/user-attachments/assets/a007c942-3af5-4136-80b0-21ae680e96ca)
+
+The component count figure show the number of nodes (distinct virus + run) and edges (contigs) per components which shows how internally interconnected each component is.
+
+The component degree figure shows the average number of `viruses per run` or `runs per virus` for each component. A component is `virus rich` when `sOTU degree > run degree` or `run rich` when `sOTU degree < run degree`.
+
+![Emieria Virome Component Figure](https://github.com/user-attachments/assets/f3ec45ba-e2ee-43b8-9da2-0c188d8a90b0)
 
 ## Quantifying Virus-Virome Specificity
 
