@@ -23,7 +23,7 @@ The `{Virome}` is represented as a `weighted` `undirected`, `bipartite` graph wh
 
 ![Virome Example](https://github.com/user-attachments/assets/3f824a68-89f7-4af6-aa0b-658d63364a82)
 
-The displayed `label` on the Virome Graph will be the `taxonomic species` taken from the highest quality alignment of the `sOTU` (u26089) to GenBank (Eimeria stiedai RNA virus 1, `YP_009551684.1` aligned with 100% amino acid identity).
+The `label` on the Virome Graph is the GenBank "taxonomic species" when the `sOTU` (u26089) is aligned to GenBank `nr`. Here,`u26089` aligns to Eimeria stiedai RNA virus 1, `YP_009551684.1` with 100% amino acid identity.
 
 ![image](https://github.com/user-attachments/assets/f7511802-d188-4cd7-a652-4235deade992)
 
