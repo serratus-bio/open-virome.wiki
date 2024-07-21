@@ -45,7 +45,7 @@ Consider an example with 10 nodes, you can have either (left) 8 viruses in 2 run
 
 The component count figure show the number of nodes (distinct virus + run) and edges (contigs) per components which shows how internally interconnected each component is.
 
-The component degree figure shows the average number of `viruses per run` or `runs per virus` for each component. A component is `virus rich` when `sOTU degree > run degree` or `run rich` when `sOTU degree < run degree`.
+The component degree figure shows the average number of `viruses per run` or `runs per virus` for each component. A component is `virus rich` when `sOTU degree < run degree` or `run rich` when `sOTU degree > run degree`. In the `Eimeria Virome`, all the components are `run rich`, meaning that on average each virus is represented by multiple runs.
 
 ![Emieria Virome Component Figure](https://github.com/user-attachments/assets/f3ec45ba-e2ee-43b8-9da2-0c188d8a90b0)
 
