@@ -1,6 +1,8 @@
 ## `{Virome}`
 
-For *Open Virome* we define a `{Virome}` as the collection of all viruses _associated_ with a set of sequencing datasets (called `runs`). Any shared run-property can unify the set of runs into a virome, and runs can belong to multiple viromes, for example
+In the *Open Virome* a `{Virome}` as the collection of all viruses _associated_ with a set of sequencing datasets (called `runs`).
+
+Any `property` unifying a set of runs constitutes that specific `<property> virome` , and runs can belong to multiple viromes, for example
 
 (1) All runs which are labelled as `Eimeria sp.` make the `Eimeria Virome`
 
@@ -8,12 +10,14 @@ For *Open Virome* we define a `{Virome}` as the collection of all viruses _assoc
 
 (3) All runs taken from freshwater lakes make the `Freshwater Lake Virome`
 
+One `run` may be a member of (1), (2), (3), it is part of the intersection of these three viromes.
+
 ### Virome Graph
 
-The `{Virome}` can be represented as a `weighted`, `undirected`, `bipartite` graph where:
+The `{Virome}` is represented as a `weighted` `undirected`, `bipartite` graph where:
 
-- `Virus Node` (hexagon): `species-like Operational Taxonomic Units (sOTU)` of RNA viruses as defined in [`palmDB`](https://github.com/ababaian/palmdb)
-- `Run Node` (circle): sequencing `runs` constituting the`{Virome}`
+- `Virus Node` (hexagon): an abstract unit of virus, defined here as `species-like Operational Taxonomic Units (sOTU)` of RNA viruse (See: [`palmDB`](https://github.com/ababaian/palmdb))
+- `Run Node` (circle): sequencing `runs` from the Sequence Read Archive
 - `Edge` (solid line): a contig within the `run`, with an `sOTU` identified on it
 - `Edge` (weight): thickness of the line is scaled by the viral contig 'read coverage'
 
