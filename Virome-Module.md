@@ -39,7 +39,7 @@ The `45 run nodes` contain `30 virus nodes` with `107 detection edges`. These ca
 
 ![Eimeria Virome](https://github.com/user-attachments/assets/eadd7aa3-3c4f-47d2-b5ff-7c55dab931ff)
 
-Consider an example with 10 nodes, you can have either (left) 8 viruses in 2 runs, or (right) 2 viruses in 8 runs with varying relationship density  (contig, edges) and expression (coverage, edge-weight). Component figures summarize these relationships.
+Consider an example with 10 nodes, you can have either (left, `virus-rich`) 8 viruses in 2 runs, or (right, `run-rich`) 2 viruses in 8 runs with varying relationship density (contig, edges) and expression (coverage, edge-weight). Component figures summarize these relationships.
 
 ![10-node examples](https://github.com/user-attachments/assets/a007c942-3af5-4136-80b0-21ae680e96ca)
 
