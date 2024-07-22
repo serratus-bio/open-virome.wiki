@@ -107,16 +107,18 @@ The `Virome Rank` or `Vrank` is a heuristic score combining a measurement of the
 ![Eimeria PageRank](https://github.com/user-attachments/assets/a4ac0582-0543-4756-aa58-6b2da98ff64e)
 
 
-
 To calculate `ViromeRank`
 ```
 ViromeRank_sOTU = PageRank_sOTU * ViromeEnrichment_sOTU
 ```
 
-![Virome Rank Graph](https://github.com/user-attachments/assets/45dee398-6d70-4cd6-a3c9-bd3d51e53885)
-
+##### Eimeria ViromeRank
 ![Eimeria ViromeRank](https://github.com/user-attachments/assets/6bc24c52-9504-461b-9dd3-dd72bbd8af78)
 
+
+And the relationship between the two via `Vrich`
+
+![Virome Rank Graph](https://github.com/user-attachments/assets/45dee398-6d70-4cd6-a3c9-bd3d51e53885)
 
 
 
