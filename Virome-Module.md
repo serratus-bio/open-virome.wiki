@@ -103,7 +103,9 @@ v.exact <- -log10( min(1 ,  FT$p.value * n.tests) )
 The `Virome Rank` or `Vrank` is a heuristic score combining a measurement of the centrality of a virus within a Virome using the Google [`PageRank`](https://en.wikipedia.org/wiki/PageRank) algorithm. This can be thought of as a way of identifying viruses which are "core" or abundant within the virome, supported by multiple datasets.
 
 ##### Eimeria PageRank
-![Eimeria PageRank](https://github.com/user-attachments/assets/5ee7ddce-aaa3-4db4-a362-20fe87be3a91)
+
+![Eimeria PageRank](https://github.com/user-attachments/assets/a4ac0582-0543-4756-aa58-6b2da98ff64e)
+
 
 
 To calculate `ViromeRank`
