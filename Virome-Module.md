@@ -37,7 +37,7 @@ Each `{Virome}` can be divided into [`connected components`](https://en.wikipedi
 
 The `45 run nodes` contain `30 virus nodes` with `107 detection edges`. These can be grouped into `6 components` shown below as disjoint graphs.
 
-![Eimeria Virome](https://github.com/user-attachments/assets/eadd7aa3-3c4f-47d2-b5ff-7c55dab931ff)
+![Eimeria Virome](https://github.com/user-attachments/assets/888fbc8e-784c-4b6d-98fb-288cb0b0cbe6)
 
 Consider an example with 10 nodes, you can have either (left, `virus-rich`) 8 viruses in 2 runs, or (right, `run-rich`) 2 viruses in 8 runs with varying relationship density (contig, edges) and expression (coverage, edge-weight). Component figures summarize these relationships.
 
