@@ -118,7 +118,4 @@ ViromeRank_sOTU = PageRank_sOTU * ViromeEnrichment_sOTU
 
 And the relationship between the two via `Vrich`
 
-![Virome Rank Graph](https://github.com/user-attachments/assets/45dee398-6d70-4cd6-a3c9-bd3d51e53885)
-
-
-
+![Virome Rank Graph](https://github.com/user-attachments/assets/28ed25ce-32f7-4fcc-bc2e-ed7712e7a178)
