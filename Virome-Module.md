@@ -92,9 +92,14 @@ FT <- fisher.test( rbind(  c( n_vir, m_vir ),
 # Virome Exact Score
 v.exact <- -log10( min(1 ,  FT$p.value * n.tests) )
 
-  # IF Virome Exact is >100 or INF, set to 100
-      if ( v.exact > 100 ){
-        v.exact <- 100
+  # IF Virome Exact is >10 or INF, set to 10
+      if ( v.exact > 10 ){
+        v.exact <- 10
+      }
+      
+  # IF Virome Exact is == 0, set it to 0.1
+      if ( v.exact == 0){
+        v.exact <- 0.1
       }
 ```
 
@@ -109,13 +114,12 @@ The `Virome Rank` or `Vrank` is a heuristic score combining a measurement of the
 
 To calculate `ViromeRank`
 ```
-ViromeRank_sOTU = PageRank_sOTU * ViromeEnrichment_sOTU
+ViromeRank_sOTU = PageRank_sOTU * ViromeEnrichment_sOTU * VExact_sOTU
 ```
 
 ##### Eimeria ViromeRank
 
 ![Eimeria ViromeRank](https://github.com/user-attachments/assets/4696915b-c815-41c7-b0d1-7e886882b3eb)
-
 
 And the relationship between the two via `Vrich`. Note, while the `u653854` Rabbit hemorrhagic disease virus node is central, it is not `virome`-specific and thus down-weighted in importance by `VRank`.
 
