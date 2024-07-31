@@ -104,7 +104,7 @@ The `Virome Rank` or `Vrank` is a heuristic score combining a measurement of the
 
 ##### Eimeria PageRank
 
-![Eimeria PageRank](https://github.com/user-attachments/assets/a4ac0582-0543-4756-aa58-6b2da98ff64e)
+![Eimeria PageRank](https://github.com/user-attachments/assets/4e16d7a7-b082-463a-91f4-d8e7ad1a8b08)
 
 
 To calculate `ViromeRank`
@@ -113,9 +113,10 @@ ViromeRank_sOTU = PageRank_sOTU * ViromeEnrichment_sOTU
 ```
 
 ##### Eimeria ViromeRank
-![Eimeria ViromeRank](https://github.com/user-attachments/assets/6bc24c52-9504-461b-9dd3-dd72bbd8af78)
+
+![Eimeria ViromeRank](https://github.com/user-attachments/assets/4696915b-c815-41c7-b0d1-7e886882b3eb)
 
 
-And the relationship between the two via `Vrich`
+And the relationship between the two via `Vrich`. Note, while the `u653854` Rabbit hemorrhagic disease virus node is central, it is not `virome`-specific and thus down-weighted in importance by `VRank`.
 
-![Virome Rank Graph](https://github.com/user-attachments/assets/28ed25ce-32f7-4fcc-bc2e-ed7712e7a178)
+![Virome Rank Graph](https://github.com/user-attachments/assets/50afdc9b-fb0d-43ac-b91e-8af662188081)
