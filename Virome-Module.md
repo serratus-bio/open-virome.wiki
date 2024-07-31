@@ -68,7 +68,7 @@ The size of the virus nodes are scaled by `Vrich`, for example the `5 / 6` obser
 
 ### Virome Exact Score (`Vexact`)
 
-The `Vexact` score is the `-log10( p.value )` of a `Fisher's Exact Test` with `Bonferroni Correction` for multiple-testing.
+The `Vexact` score is the `-log10( p.value )` of a `Fisher's Exact Test` with `Bonferroni` multiple-testing correction, scaled to `[0.1 , 10]` 
 
 ```
 {Virome}   is the sum observation of all i sOTU in given virome
