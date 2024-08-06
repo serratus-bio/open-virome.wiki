@@ -2,6 +2,8 @@
 
 In the *Open Virome* a `{Virome}` as the collection of all viruses _associated_ with a set of sequencing datasets (called `runs`).
 
+![Virome Icon](https://github.com/user-attachments/assets/b43acf79-f5f8-4726-87e8-7c0b947fa30f)
+
 Any `property` unifying a set of runs constitutes that specific `<property> virome` , and runs can belong to multiple viromes, for example
 
 (1) All runs which are labelled as `Eimeria sp.` make the `Eimeria Virome`
