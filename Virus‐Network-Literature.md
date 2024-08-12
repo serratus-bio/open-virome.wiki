@@ -1,0 +1,3 @@
+- Eppley et al., 2022 [Marine viral particles reveal an expansive repertoire of phage-parasitizing mobile elements](https://www.pnas.org/doi/10.1073/pnas.2212722119): Use a bipartite network of `virus satellite` and `VOGdb HMM` (protein domain) to represent diversity and admixture of genomes.
+
+> "Larger was partitioned into modules 2 through 12 using the constant Potts model ([57](https://www.pnas.org/doi/10.1073/pnas.2212722119#core-r57)) as implemented by the leidenalg Python package."
