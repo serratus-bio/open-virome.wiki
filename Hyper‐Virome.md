@@ -18,4 +18,4 @@ The `{{Hyper-Virome}}` is represented as a `weighted` `undirected`, `bipartite` 
 
 ![image](https://github.com/user-attachments/assets/f1f7cbd2-add7-42c2-97e5-ccf3c93fd483)
 
-The `{{SRA Genus}}` spans `236 788` sequencing datasets, which make up `4,451` individual `{Genus}` viromes (one per taxonomic genus). The `71,497` RNA virus nodes interlink the viromes with `176 902` edges, the summary of `819 696` contigs.
+The `{{SRA Genus}}` spans `236,788` sequencing datasets, which make up `4,451` individual `{Genus}` viromes (one per taxonomic genus). The `71,497` RNA virus nodes interlink the viromes with `176,902` edges, the summary of `819,696` individual contigs.
