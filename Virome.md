@@ -14,7 +14,7 @@ Any `property` unifying a set of runs constitutes that specific `<property> viro
 
 One `run` may be a member of (1), (2), (3), it is part of the intersection of these three viromes.
 
-### Virome Graph
+### `{Virome}` Graph
 
 The `{Virome}` is represented as a `weighted` `undirected`, `bipartite` graph where:
 
