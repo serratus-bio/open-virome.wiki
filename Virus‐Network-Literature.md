@@ -1,3 +1,7 @@
 - Eppley et al., 2022 [Marine viral particles reveal an expansive repertoire of phage-parasitizing mobile elements](https://www.pnas.org/doi/10.1073/pnas.2212722119): Use a bipartite network of `virus satellite` and `VOGdb HMM` (protein domain) to represent diversity and admixture of genomes.
 
 > "Larger was partitioned into modules 2 through 12 using the constant Potts model ([57](https://www.pnas.org/doi/10.1073/pnas.2212722119#core-r57)) as implemented by the leidenalg Python package."
+
+- Carlson CJ et al., 2022 [The Global Virome in One Network (VIRION): an Atlas of Vertebrate-Virus Associations](https://doi.org/10.1128/mbio.02985-21): Harmonized database from reconciliation of existing static data sets and integration of dynamically updated databases.
+
+> "In total, the VIRION database is the largest open-source, open-access database of its kind, with roughly half a million unique records that include 9,521 resolved virus “species” (of which 1,661 are ICTV ratified), 3,692 resolved vertebrate host species, and 23,147 unique interactions between taxonomically valid organisms"
