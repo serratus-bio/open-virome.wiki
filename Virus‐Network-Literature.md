@@ -4,4 +4,8 @@
 
 - Carlson CJ et al., 2022 [The Global Virome in One Network (VIRION): an Atlas of Vertebrate-Virus Associations](https://doi.org/10.1128/mbio.02985-21): Harmonized database from reconciliation of existing static data sets and integration of dynamically updated databases.
 
-> "In total, the VIRION database is the largest open-source, open-access database of its kind, with roughly half a million unique records that include 9,521 resolved virus “species” (of which 1,661 are ICTV ratified), 3,692 resolved vertebrate host species, and 23,147 unique interactions between taxonomically valid organisms"
+> "In total, the VIRION database is the largest open-source, open-access database of its kind, with roughly half a million unique records that include 9,521 resolved virus “species” (of which 1,661 are ICTV ratified), 3,692 resolved vertebrate host species, and 23,147 unique interactions between taxonomically valid organisms."
+
+- Poisot et al., 2023 [Network embedding unveils the hidden interactions in the mammalian virome](https://doi.org/10.1016/j.patter.2023.100738): linear filtering and singular value decomposition (LF-SVD) model used for imputation to resolve sampling bias in data, then network. Graph embeddings used to predict virus-host associations.
+
+- 
