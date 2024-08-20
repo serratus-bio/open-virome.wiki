@@ -8,6 +8,6 @@
 
 - Poisot et al., 2023 [Network embedding unveils the hidden interactions in the mammalian virome](https://doi.org/10.1016/j.patter.2023.100738): linear filtering and singular value decomposition (LF-SVD) model used for imputation to resolve sampling bias in data, then applying graph embeddings to predict virus-host associations.
 
-- Ma et al., 2024 [MetagenomicKG: a knowledge graph for metagenomic applications]: MetagenomicKG integrates taxonomic, functional, and pathogenesis-related information from widely used databases, and further links these with established biomedical knowledge graphs to expand biological connections.
+- Ma et al., 2024 [MetagenomicKG: a knowledge graph for metagenomic applications](https://doi.org/10.1101%2F2024.03.14.585056): MetagenomicKG integrates taxonomic, functional, and pathogenesis-related information from widely used databases, and further links these with established biomedical knowledge graphs to expand biological connections.
 
 > "Through several use cases, we demonstrate its utility in enabling hypothesis generation regarding the relationships between microbes and diseases, generating sample-specific graph embeddings, and providing robust pathogen prediction."
