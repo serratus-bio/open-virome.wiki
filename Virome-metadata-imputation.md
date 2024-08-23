@@ -21,7 +21,11 @@
 
 ### Knowledge graph and dataset projections
 
-[image of existing KG schema]
+[image of full KG schema]
+
+[image of sOTU-sOTU p-network projection]
+
+[image of sOTU-sOTU, sOTU-Metadata heterogenous projection]
 
 ### Metadata feature engineering
 
