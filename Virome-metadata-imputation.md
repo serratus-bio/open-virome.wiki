@@ -17,13 +17,30 @@
     - Train and evaluate classifier on viromes using metadata features and co-occurence networks
     - Run classifier on all SRA runs to detect unlabled matching viromes
 
-## Evaluation
-
-### Metadata feature evaluation
-
-### Virome classification evaluation
-
-
 ## Results
 
-## Proposed experiments
+### Knowledge graph and dataset projections
+
+[image of existing KG schema]
+
+### Metadata feature engineering
+
+Problem:
+
+Proposed experiment and evaluation:
+
+[LPA results]
+
+[Leiden results]
+
+### Metadata feature propagation
+
+Problem:
+
+Proposed experiment and evaluation:
+
+### Virome classification
+
+Problem:
+
+Proposed experiment and evaluation:
