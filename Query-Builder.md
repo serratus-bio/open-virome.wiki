@@ -14,7 +14,7 @@ We can think of these filters as axes on which we slice into a viral ecological 
 
 Under the hood, the Query Builder works by constructing a minimal join between the denormalized `ov_identifiers` materialized view and the various normalized tables associated to each applied filter (table dependency chart can be found below).
 
-This initial query returns a set of **identifiers** consisting of `run_id`, `biosample`, `bioproject`, which is stored in the application state. The various Modules can then use identifiers to query for counts on their associated tables to render plots.
+This initial query returns a set of **identifiers** consisting of `run_id`, `biosample`, `bioproject`, which are stored in the global application state. The various Modules can then use the identifiers to query for counts on their associated tables to render plots.
 
 ```
 Advantages:
