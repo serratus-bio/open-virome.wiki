@@ -39,7 +39,7 @@ Disadvantages:
 | Query Builder   | `ov_identifiers`                  | run_id, biosample, bioproject |
 | SRA Run         | `sra`                             | run_id, biosample, bioproject |
 | Virome          | `palm_virome`                     | run_id, biosample, bioproject |
-| Ecology (biome) | `biosample_geographical_location` | biosample                     |
+| Ecology (geo)   | `biosample_geographical_location` | biosample                     |
 | Ecology (biome) | `bgl_gm4326_gp4326`               | biosample                     |
 | Host (Tissue)   | `biosample_tissue`                | biosample                     |
 | Host (STAT)     | `sra_stat`                        | run_id                        |
