@@ -9,6 +9,8 @@ We can think of these filters as axes on which we slice into a viral ecological 
 > Whittaker, R. H. “Evolution and Measurement of Species Diversity.” Taxon, vol. 21, no. 2/3, 1972, pp. 213–51. JSTOR, https://doi.org/10.2307/1218190 [(pdf)](https://www.immulab.fr/media/Articles/1972%20Taxon%20Whittaker%20et%20al%20Evolution%20and%20measurement%20of%20species%20diversity.pdf).
 
 
+Filters can include metadata associated directly to the SRA sequence or to the parent BioSample or BioProject.
+
 
 ## Identifiers
 
