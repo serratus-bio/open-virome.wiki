@@ -1,6 +1,6 @@
 ## Filters
 
-In the *Open Virome*, it's possible to query into a [`{Virome}`](https://github.com/serratus-bio/open-virome/wiki/Virome) using various metadata labels associated to sequence runs. We call these **filters**.
+In the *Open Virome*, it's possible to query into a [`{Virome}`](https://github.com/serratus-bio/open-virome/wiki/Virome) using various metadata labels associated to sequence runs. We call these **filters**. Filters can include metadata associated directly to the SRA sequence or to the parent BioSample or BioProject.
 
 We can think of these filters as axes on which we slice into a viral ecological niche that we want to explore.
 
@@ -9,7 +9,6 @@ We can think of these filters as axes on which we slice into a viral ecological 
 > Whittaker, R. H. “Evolution and Measurement of Species Diversity.” Taxon, vol. 21, no. 2/3, 1972, pp. 213–51. JSTOR, https://doi.org/10.2307/1218190 [(pdf)](https://www.immulab.fr/media/Articles/1972%20Taxon%20Whittaker%20et%20al%20Evolution%20and%20measurement%20of%20species%20diversity.pdf).
 
 
-Filters can include metadata associated directly to the SRA sequence or to the parent BioSample or BioProject.
 
 
 ## Identifiers
