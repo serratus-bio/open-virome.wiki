@@ -4,9 +4,9 @@ The Brenda Tissue Ontology (BTO) is a monopartite network containing `Tissue` no
 
 #### Data sources
 
-[BTW OWL data](https://raw.githubusercontent.com/BRENDA-Enzymes/BTO/master/bto.owl)
+[BTO OWL data](https://raw.githubusercontent.com/BRENDA-Enzymes/BTO/master/bto.owl)
 
-[EMBL-EBI Ontology web page](https://www.ebi.ac.uk/ols4/ontologies/bto)
+[BTO web view](https://www.ebi.ac.uk/ols4/ontologies/bto)
 
 #### Schema visualization
 
