@@ -1,7 +1,7 @@
 
 
 ### **[Wiki home](Home)**
-- *[OpenVirome.com](https://openvirome.com)**
+- [OpenVirome.com](https://openvirome.com)
 - [Open Virome web repository](https://github.com/serratus-bio/open-virome)
 - [`open.viromeR` R package](https://github.com/ababaian/open.viromeR)
 
