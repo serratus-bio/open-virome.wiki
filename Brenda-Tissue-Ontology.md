@@ -18,4 +18,5 @@ The Brenda Tissue Ontology (BTO) is a monopartite network containing `Tissue` no
 
 #### Summary stats
 
-[placeholder]
+Number of nodes: 6569
+Number of relationships: 15292
