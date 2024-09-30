@@ -4,7 +4,7 @@ The NCBI Taxonomy tree is a Monopartite network containing `Taxon` nodes, and `H
 
 #### Data sources
   
-NCBI taxonomy [data reference](https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/new_taxdump/taxdump_readme.txt).
+[NCBI taxdump FTP](https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/new_taxdump/taxdump_readme.txt)
 
 #### Schema visualization
 
