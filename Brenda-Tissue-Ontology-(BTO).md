@@ -1,6 +1,6 @@
 #### Overview
 
-[placeholder]
+The Brenda Tissue Ontology is a Directed Acyclic Graph (DAG).
 
 #### Data sources
   
