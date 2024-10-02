@@ -2,11 +2,11 @@
 
 The NCBI Taxonomy tree is a Monopartite network containing `Taxon` nodes, and `HAS_PARENT` ontology edges. This network has a hierarchical or tree structure. 
 
-A bipartite network can be formed with `SRA` nodes associated `Taxon` via `HAS_HOST_METADATA` edges.
+A bipartite network can be formed with `SRA` nodes associated `Taxon` nodes via `HAS_HOST_METADATA` edges.
 
-A bipartite network can be formed with `SRA` nodes associated `Taxon` via `HAS_HOST_STAT` edges.
+A bipartite network can be formed with `SRA` nodes associated `Taxon` nodes via `HAS_HOST_STAT` edges.
 
-A bipartite network can be formed with `SOTU` nodes associated `Taxon` via `HAS_INFERRED_TAXON` edges.
+A bipartite network can be formed with `SOTU` nodes associated `Taxon` nodes via `HAS_INFERRED_TAXON` edges.
 
 #### Data sources
   
