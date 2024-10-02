@@ -4,7 +4,7 @@
 
 The Brenda Tissue Ontology (BTO) is a monopartite network containing `Tissue` nodes and `HAS_PARENT` ontology edges. This network forms a Directed Acyclic Graph (DAG).
 
-A bipartite network can be formed with `SRA` nodes associated `Tissue` via `HAS_TISSUE_METADATA` edges.
+A bipartite network can be formed with `SRA` nodes associated `Tissue` nodes via `HAS_TISSUE_METADATA` edges.
 
 #### Data sources
 
