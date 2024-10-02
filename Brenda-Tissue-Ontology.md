@@ -1,6 +1,10 @@
+[Last updated: 02/10/24]
+
 #### Overview
 
 The Brenda Tissue Ontology (BTO) is a monopartite network containing `Tissue` nodes and `HAS_PARENT` ontology edges. This network forms a Directed Acyclic Graph (DAG).
+
+A bipartite network can be formed with `SRA` nodes associated `Tissue` via `HAS_TISSUE_METADATA` edges.
 
 #### Data sources
 
@@ -18,5 +22,14 @@ The Brenda Tissue Ontology (BTO) is a monopartite network containing `Tissue` no
 
 #### Summary stats
 
-Number of nodes: 6569
-Number of relationships: 15292
+Total number of `Tissue` nodes: 6,569
+
+Total number of `HAS_PARENT` relationships: 15,292
+
+Total number of `HAS_TISSUE_METADATA` relationships: 6,869,797
+
+In the monopartite tissue network, most of the tissue nodes (6511/6569) form a connected component and the remaining 58 tissues are isolated.
+
+<img width="952" alt="Screen Shot 2024-10-02 at 3 08 17 PM" src="https://github.com/user-attachments/assets/c9bb40e1-f54e-4886-a6a7-3a297f250164">
+
+
