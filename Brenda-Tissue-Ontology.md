@@ -26,7 +26,3 @@ Total number of `HAS_TISSUE_METADATA` relationships: **6,869,797**
 
 In the monopartite tissue network, the majority of the tissue nodes (6511/6569) form a connected component and the remaining 58 tissues are isolated.
 
-<p align="center">
-<img width="700" src="https://github.com/user-attachments/assets/c9bb40e1-f54e-4886-a6a7-3a297f250164">
-</p>
-
