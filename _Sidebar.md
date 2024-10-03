@@ -7,7 +7,7 @@
 
 ### Graph Structures
 - [[Virome]]
-- [[Phylogenetic-Network]]
+- [[Phylogenetic Network]]
 - [[Hypervirome]]
 
 ### Open Virome (Web)
