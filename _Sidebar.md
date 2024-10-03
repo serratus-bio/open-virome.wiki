@@ -8,9 +8,9 @@
 ### Graph Structures
 - [[Virome]]
 - [[Phylogenetic Network]]
-- [[Hypervirome]]
 - [[Taxonomy Network]]
 - [[Tissue Network]]
+- [[Hypervirome]]
 
 ### Open Virome (Web)
 - [[Query Builder]]
