@@ -1,4 +1,4 @@
-## Brenda Tissue Ontology Network
+## Tissue Network
 
 The Brenda Tissue Ontology (BTO) is a monopartite network containing `Tissue` nodes and `HAS_PARENT` ontology edges. This network forms a Directed Acyclic Graph (DAG). The nodes and edges are extracted from [BTO OWL data](https://raw.githubusercontent.com/BRENDA-Enzymes/BTO/master/bto.owl).
 
@@ -22,9 +22,9 @@ Total number of `HAS_TISSUE_METADATA` relationships: **6,869,797**
 
 In the monopartite tissue network, the majority of the tissue nodes (6511/6569) form a connected component and the remaining 58 tissues are isolated.
 
-## Community detection
+## Communities
 
-Visualizing the entire network with a force-directed layout shows naturally forming communities of closely related tissue terms. We can use hierarchical community detection to reduce the number of labels during feature engineering, from 6569 intial terms to communities 1623 at the first level of hierarchical clustering. 
+Visualizing the entire network with a force-directed layout shows naturally forming communities of closely related tissue terms. We can use hierarchical community detection algorithms to reduce the number of labels during a feature engineering step. 
 
 <p align="center">
 <img width="700" src="https://github.com/user-attachments/assets/eab46cb8-8f3d-4538-8996-8f8f55dbd3e9">
