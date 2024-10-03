@@ -14,11 +14,15 @@ A bipartite network can be formed with `SOTU` nodes associated `Taxon` nodes via
 
 #### Schema
 
-[placeholder]
+Taxonomy Tree
+<img width="203" alt="Screen Shot 2024-10-03 at 2 07 52 PM" src="https://github.com/user-attachments/assets/3ad3f958-3094-403f-a830-c0fa0cea1a48">
+
 
 #### Network visualization
 
 [placeholder]
+
+
 
 #### Summary stats
 
