@@ -9,6 +9,8 @@
 - [[Virome]]
 - [[Phylogenetic Network]]
 - [[Hypervirome]]
+- [[Taxonomy Network]]
+- [[Tissue Network]]
 
 ### Open Virome (Web)
 - [[Query Builder]]
