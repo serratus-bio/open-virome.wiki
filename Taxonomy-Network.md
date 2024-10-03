@@ -1,4 +1,4 @@
-## NCBI Taxonomy Tree
+## NCBI Taxonomy
 
 The NCBI Taxonomy forms a Monopartite network containing `Taxon` nodes, and `HAS_PARENT` ontology edges. This network has a hierarchical or tree structure. The nodes and edges are extracted from [NCBI Taxonomy FTP](https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/new_taxdump/taxdump_readme.txt).
 
