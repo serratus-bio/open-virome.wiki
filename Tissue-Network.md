@@ -1,6 +1,6 @@
 ## Brenda Tissue Ontology
 
-The Brenda Tissue Ontology (BTO) forms a monopartite network containing `Tissue` nodes and `HAS_PARENT` ontology edges. This network forms a Directed Acyclic Graph (DAG). The nodes and edges are extracted from [BTO OWL data](https://raw.githubusercontent.com/BRENDA-Enzymes/BTO/master/bto.owl).
+The Brenda Tissue Ontology (BTO) forms a monopartite network containing `Tissue` nodes and `HAS_PARENT` edges from a human curated ontology. This network forms a Directed Acyclic Graph (DAG). The nodes and edges are extracted from [BTO OWL data](https://raw.githubusercontent.com/BRENDA-Enzymes/BTO/master/bto.owl).
 
 <p align="center">
 <img width="400" src="https://github.com/user-attachments/assets/667d4439-a5f9-4811-8ef2-1a1a6bc731b6">
