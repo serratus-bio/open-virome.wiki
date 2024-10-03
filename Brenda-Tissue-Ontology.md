@@ -14,7 +14,11 @@ A bipartite network can be formed with `SRA` nodes and associated `Tissue` nodes
 
 #### Network visualization
 
-[placeholder]
+Visualizing the entire network with a force-directed layout shows naturally forming communities of closely related tissue terms.
+
+<p align="center">
+<img width="700" alt="Screen Shot 2024-10-03 at 3 45 08 PM" src="https://github.com/user-attachments/assets/eab46cb8-8f3d-4538-8996-8f8f55dbd3e9">
+</p>
 
 #### Summary stats
 
