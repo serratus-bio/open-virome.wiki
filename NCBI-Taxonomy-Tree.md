@@ -1,4 +1,4 @@
-#### Overview
+## Taxonomy Tree
 
 The NCBI Taxonomy tree is a Monopartite network containing `Taxon` nodes, and `HAS_PARENT` ontology edges. This network has a hierarchical or tree structure. The nodes and edges are extracted from [NCBI Taxonomy FTP](https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/new_taxdump/taxdump_readme.txt).
 
@@ -24,14 +24,7 @@ A bipartite network can be formed with `SOTU` nodes and associated `Taxon` nodes
 <img width="400"  src="https://github.com/user-attachments/assets/f747ab4d-bbc7-4a84-985e-7b0c9d85a276">
 </p>
 
-
-#### Network visualization
-
-[placeholder]
-
-
-
-#### Summary stats
+## Summary stats
 
 Total number of `Taxon` nodes: **2,501,873**
 
@@ -44,3 +37,13 @@ Total number of `HAS_HOST_STAT` relationships: **17,597,641**
 Total number of `HAS_INFERRED_TAXON` relationships: **950,482**
 
 In the monopartite taxonomy network, all `Taxon` nodes form a single connected component.
+
+
+## Communities
+
+Visualizing the entire network with a force-directed layout shows naturally forming communities of closely related taxonomy ids. We can use hierarchical community detection algorithms to reduce the number of labels during a feature engineering step.
+
+<p align="center">
+<img width="700" src="https://github.com/user-attachments/assets/1ddb4da4-585c-4d68-9c96-67be9ed65b61">
+</p>
+
