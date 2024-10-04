@@ -6,7 +6,7 @@ The Brenda Tissue Ontology (BTO) forms a monopartite network containing `Tissue`
 <img width="400" src="https://github.com/user-attachments/assets/667d4439-a5f9-4811-8ef2-1a1a6bc731b6">
 </p>
 
-A bipartite network can be formed with `SRA` nodes and associated `Tissue` nodes via `HAS_TISSUE_METADATA` edges. These edges are mined from BioSample metadata associated to the run which is then mapped to a matching term in the BTO.
+A bipartite network can be formed with SRA `Run` nodes and their associated `Tissue` nodes via `HAS_TISSUE_METADATA` edges. These edges are mined from BioSample metadata associated to the run which is then mapped to a matching term in the BTO.
 
 <p align="center">
 <img width="400" src="https://github.com/user-attachments/assets/aeb4cfc0-86db-47cd-bbd5-7e736f47dcb8">
