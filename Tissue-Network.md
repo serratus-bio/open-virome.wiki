@@ -20,9 +20,9 @@ Total number of `HAS_PARENT` relationships: **15,292**
 
 Total number of `HAS_TISSUE_METADATA` relationships: **6,869,797**
 
-In the monopartite tissue network, the majority of the tissue nodes (6511/6569) form a connected component and the remaining 58 tissues are isolated.
-
 ## Communities
+
+In the monopartite tissue network, the majority of the tissue nodes (6511/6569) form a connected component and the remaining 58 tissues are isolated.
 
 Visualizing the entire network with a force-directed layout shows naturally forming communities of closely related tissue terms. We can use hierarchical community detection algorithms to reduce the number of labels during a feature engineering step. 
 
