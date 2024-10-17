@@ -9,7 +9,7 @@ Open Virome Project-specific terms:
 ## L
 - Library (Alex): ...
 
-- Location (Alex): ...
+- Location: A point in space, particularly in the world (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)).
 
 ## P
 
