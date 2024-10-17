@@ -23,7 +23,7 @@ Open Virome project specific terms:
 - Run: Data derived from sequencing a **library**. i.e. output from the sequencer. An **experiment** may contain more than one associated **run**s.
 
 ## S
-- sOTU: **s**pecies-like **O**perational **T**axonomic **U**nit, inferred from clustering all **palmprint**s in groups of sequences with >90% identity. A single **sOTU** is chosen as representative for each of these groups. An **sOTU** is a **palmprint** as well.
+- sOTU: **s**pecies-like **O**perational **T**axonomic **U**nit, inferred from clustering all **palmprint**s in groups of sequences with >90% identity. A single **palmprint** is chosen as representative for each of these groups, which is defined to be the **sOTU**.
 
 - Spot (Artem?): (slightly different meaning on STAT?)
 
