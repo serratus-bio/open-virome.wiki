@@ -8,7 +8,7 @@ Open Virome project specific terms:
 - Experiment (under the context of SRA, someone?): ...
 
 ## H
-- Hit: Hit is almost never an appropriate choice as least ambiguous terms exist in the glossary. If that is not the case, feel free to add a new (term, definition) here.
+- Hit: Hit is almost never an appropriate choice as least ambiguous terms exist in the glossary. If that is not the case, feel free to add a new entry here.
 
 ## L
 - Library: A sequencing library, usually alludes to one particular vial(?) coming from a biological **sample** that has been prepared for sequencing. Avoid using **library** to refer to an **experiment** or a **run**; use the most appropriate term instead.
