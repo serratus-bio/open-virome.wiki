@@ -23,6 +23,8 @@ Open Virome Project-specific terms:
 
 - Spot (Artem?): ...
 
+- SRA: See [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
+
 ## V
 
 - [`Virome`](https://github.com/serratus-bio/open-virome/wiki/Virome): The collection of all viruses associated with a set of sequencing `runs`. Can also be denoted with single-curly brackets as `{Virome}` or to state a specific virome like that of Eimeria species, `{Eimeria}`.
