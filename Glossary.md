@@ -8,7 +8,7 @@ Open Virome Project-specific terms:
 - Experiment (context SRA, up for grabs): ...
 
 ## H
-- Hit (Alex): ...
+- Hit: Hit is almost never an appropriate choice as least ambiguous terms exist in the glossary. If that is not the case, feel free to add a new (term,definition) here.
 
 ## L
 - Library: A sequencing library, usually alludes to one particular vial(?) coming from a biological sample that has been prepared to be sequenced. Avoid using **library** to refer to an **experiment** or a **run**; use the most appropriate term instead.
@@ -25,7 +25,7 @@ Open Virome Project-specific terms:
 ## S
 - sOTU: **s**pecies-like **O**perational **T**axonomic **U**nit, inferred from clustering all **palmprint**s in groups of sequences with >90% identity. A single **sOTU** is chosen as representative for each of these groups. An **sOTU** is a **palmprint** as well.
 
-- Spot (Artem?): ...
+- Spot (Artem?): (slightly different meaning on STAT?)
 
 - SRA: NCBI's **S**equence **R**ead **A**rchive, see [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
 
