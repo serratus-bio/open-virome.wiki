@@ -11,7 +11,7 @@ Open Virome Project-specific terms:
 - Hit (Alex): ...
 
 ## L
-- Library: A sequencing library, usually alludes to one particular vial(?) coming from a biological sample that has been prepared to be sequenced. Avoid using **library** to refer to an **experiment** or a **run**, whenever possible, use the most appropriate term.
+- Library: A sequencing library, usually alludes to one particular vial(?) coming from a biological sample that has been prepared to be sequenced. Avoid using **library** to refer to an **experiment** or a **run**; use the most appropriate term instead.
 
 - Location: A point in space, particularly, in the globe (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)). While this definition may seem self-evident, it's important to state that this is the term that should be used over others (e.g. **place**, **site**, **spot**) which have a different meaning in the context of this project.
 
