@@ -23,7 +23,7 @@ Open Virome Project-specific terms:
 
 - Spot (Artem?): ...
 
-- SRA: See [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
+- SRA: NCBI's **S**equence **R**ead **A**rchive, see [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
 
 ## V
 
