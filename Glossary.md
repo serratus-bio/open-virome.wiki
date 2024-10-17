@@ -9,7 +9,7 @@ Open Virome Project-specific terms:
 ## L
 - Library (Alex): ...
 
-- Location: A point in space, particularly in the world (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)).
+- Location: A point in space, particularly, in the globe (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)). While this definition may seem obvious, it's important to state that this is the term that should be used over others like **place**, **site**, **spot** as they have their own specific meaning within this project.
 
 ## P
 
@@ -20,6 +20,8 @@ Open Virome Project-specific terms:
 
 ## S
 - sOTU (Alex): ...
+
+- Spot (Artem?): ...
 
 ## V
 
