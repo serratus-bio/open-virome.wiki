@@ -17,7 +17,7 @@ Open Virome project specific terms:
 
 ## P
 
-- Palmprint: A protein sequence spanning three well-conserved sequence motifs (A, B and C) of an RdRP, including intervening variable regions. All *palmprint*s are unique, which makes them suitable to be used as a primitive for fingerprinting viruses.
+- Palmprint: A protein sequence spanning three well-conserved sequence motifs (A, B and C) of an RdRP, including intervening variable regions. All **palmprint**s are unique, which makes them suitable to be used as a primitive for fingerprinting viruses.
 
 ## R
 - Run: Data derived from sequencing a **library**. i.e. output from the sequencer. An **experiment** may contain more than one associated **run**s.
