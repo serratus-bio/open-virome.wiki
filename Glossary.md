@@ -1,7 +1,7 @@
 Open Virome Project Specific Terminology
 
 ## C
-- Contig: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
+- Contig: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. [See more details on Logan Contigs here](https://github.com/IndexThePlanet/Logan/blob/main/Contigs.md). A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
 
 ## E
 
@@ -14,6 +14,8 @@ Open Virome Project Specific Terminology
 - Library: A sequencing library, usually alludes to one particular vial(?) coming from a biological **sample** that has been prepared for sequencing. Avoid using **library** to refer to an **experiment** or a **run**; use the more appropriate term instead.
 
 - Location: A point in space, particularly, in the globe (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)). While this definition may seem self-evident, it's important to state that this is the term that should be used over others (e.g. **place**, **site**, **spot**) which have a different meaning in the context of this project.
+
+- Logan: Logan is an expansive genetics dataset consisting of the genome assemblies of all 27M DNA/RNA-seq data (44+ petabases) in the Sequence Read Archive.
 
 ## P
 
@@ -28,6 +30,9 @@ Open Virome Project Specific Terminology
 - Spot (Artem?): (slightly different meaning on STAT?)
 
 - SRA: NCBI's **S**equence **R**ead **A**rchive, see [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
+
+## U
+- Unitig: Represent non-branching sequences in a de Bruijn assembly graph. In Logan unitigs, kmers of size k=31 are used. [See more details here](https://github.com/IndexThePlanet/Logan/blob/main/Unitigs.md). 
 
 ## V
 
