@@ -1,7 +1,7 @@
 Open Virome Project Specific Terminology
 
 ## C
-- Contig: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. [See more details on Logan Contigs here](https://github.com/IndexThePlanet/Logan/blob/main/Contigs.md). A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
+- Contig: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. See more details on [Logan Contigs here](https://github.com/IndexThePlanet/Logan/blob/main/Contigs.md). A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
 
 ## E
 
@@ -32,7 +32,7 @@ Open Virome Project Specific Terminology
 - SRA: NCBI's **S**equence **R**ead **A**rchive, see [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
 
 ## U
-- Unitig: Represent non-branching sequences in a de Bruijn assembly graph. In Logan unitigs, kmers of size k=31 are used. [See more details here](https://github.com/IndexThePlanet/Logan/blob/main/Unitigs.md). 
+- Unitig: Represent non-branching sequences in a de Bruijn assembly graph. In Logan unitigs, kmers of size k=31 are used. See more details on [Logan Unitigs here](https://github.com/IndexThePlanet/Logan/blob/main/Unitigs.md). 
 
 ## V
 
