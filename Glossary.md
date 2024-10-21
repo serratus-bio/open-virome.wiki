@@ -1,6 +1,7 @@
 Open Virome Project Specific Terminology
 ## B
 - Bioproject: Summary of several data elements including a project's scope, materials and objectives.
+- Bipartite network: A graph where nodes are split into two distinct sets (U and V), and edges only link nodes from one set to the other. In other words, every edge connects a node in set U to a node in set V, with no connections within the same set.
 
 ## C
 - Contig: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. See more details on [Logan Contigs here](https://github.com/IndexThePlanet/Logan/blob/main/Contigs.md). A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
@@ -22,6 +23,9 @@ Open Virome Project Specific Terminology
 - Location: A point in space, particularly, in the globe (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)). While this definition may seem self-evident, it's important to state that this is the term that should be used over others (e.g. **place**, **site**, **spot**) which have a different meaning in the context of this project.
 
 - Logan: Logan is an expansive genetics dataset consisting of the genome assemblies of all 27M DNA/RNA-seq data (44+ petabases) in the Sequence Read Archive.
+
+## M
+- Monopartite network: A graph where all nodes belong to a single set or type, and edges can connect any pair of nodes within that set.
 
 ## N
 
@@ -47,7 +51,7 @@ Open Virome Project Specific Terminology
 - SRA: NCBI's **S**equence **R**ead **A**rchive, see [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
 
 ## U
-- Unitig: Represent non-branching sequences in a de Bruijn assembly graph. In Logan unitigs, kmers of size k=31 are used. See more details on [Logan Unitigs here](https://github.com/IndexThePlanet/Logan/blob/main/Unitigs.md). 
+- Unitig: Represents a non-branching sequence in a de Bruijn assembly graph. In Logan unitigs, kmers of size k=31 are used. See more details on [Logan Unitigs here](https://github.com/IndexThePlanet/Logan/blob/main/Unitigs.md). 
 
 ## V
 
