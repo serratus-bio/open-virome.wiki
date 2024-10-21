@@ -15,7 +15,7 @@ Open Virome Project Specific Terminology
 
 ## E
 
-- `Experiment` (under the context of SRA, someone?): ...
+- `Experiment` (NCBI Ecosystem "Experiment Accession", Not currently used)
 
 ## H
 - `Heterogenous network`: a graph with more than one *type* of node and/or edge. This means that nodes and edge have different sets of features, likely with different encodings and dimensions.
