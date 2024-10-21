@@ -1,58 +1,58 @@
 Open Virome Project Specific Terminology
 ## B
-- Bioproject: Summary of several data elements including a project's scope, materials and objectives.
-- Bipartite network: A graph where nodes are split into two distinct sets (U and V), and edges only link nodes from one set to the other. In other words, every edge connects a node in set U to a node in set V, with no connections within the same set.
+- `Bioproject`: Summary of several data elements including a project's scope, materials and objectives.
+- `Bipartite network`: A graph where nodes are split into two distinct sets (U and V), and edges only link nodes from one set to the other. In other words, every edge connects a node in set U to a node in set V, with no connections within the same set.
 
 ## C
-- Contig: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. See more details on [Logan Contigs here](https://github.com/IndexThePlanet/Logan/blob/main/Contigs.md). A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
+- `Contig`: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. See more details on [Logan Contigs here](https://github.com/IndexThePlanet/Logan/blob/main/Contigs.md). A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
 
-- Community: A cluster of data points within a database that are similar to each other, usually algorithmically formed. (i.e a group of nodes within a graph database that share a property)
+- `Community`: A cluster of data points within a database that are similar to each other, usually algorithmically formed. (i.e a group of nodes within a graph database that share a property)
 
 ## E
 
-- Experiment (under the context of SRA, someone?): ...
+- `Experiment` (under the context of SRA, someone?): ...
 
 ## H
-- Heterogenous network: a graph with more than one *type* of node and/or edge. This means that nodes and edge have different sets of features, likely with different encodings and dimensions.
-- Hit: This term is almost never an appropriate choice as least ambiguous ones exist in the glossary. If that is not the case, feel free to add a new entry here.
-- Homogenous network: A homogeneous network is a graph where all nodes and edges are of the same *type*. In particular, all nodes and edges have the same feature encoding and dimension.
+- `Heterogenous network`: a graph with more than one *type* of node and/or edge. This means that nodes and edge have different sets of features, likely with different encodings and dimensions.
+- `Hit`: This term is almost never an appropriate choice as least ambiguous ones exist in the glossary. If that is not the case, feel free to add a new entry here.
+- `Homogenous network`: A homogeneous network is a graph where all nodes and edges are of the same *type*. In particular, all nodes and edges have the same feature encoding and dimension.
 ## L
-- Library: A sequencing library, usually alludes to one particular vial(?) coming from a biological **sample** that has been prepared for sequencing. Avoid using **library** to refer to an **experiment** or a **run**; use the more appropriate term instead.
+- `Library`: A sequencing library, usually alludes to one particular vial(?) coming from a biological **sample** that has been prepared for sequencing. Avoid using **library** to refer to an **experiment** or a **run**; use the more appropriate term instead.
 
-- LLM: Short for Large Language Model, this term describes a machine learning model with a focus on NLP by training on massive datasets of text and generating "human-like" responses.
+- `LLM`: Short for Large Language Model, this term describes a machine learning model with a focus on NLP by training on massive datasets of text and generating "human-like" responses.
 
-- Location: A point in space, particularly, in the globe (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)). While this definition may seem self-evident, it's important to state that this is the term that should be used over others (e.g. **place**, **site**, **spot**) which have a different meaning in the context of this project.
+- `Location`: A point in space, particularly, in the globe (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)). While this definition may seem self-evident, it's important to state that this is the term that should be used over others (e.g. **place**, **site**, **spot**) which have a different meaning in the context of this project.
 
-- Logan: Logan is an expansive genetics dataset consisting of the genome assemblies of all 27M DNA/RNA-seq data (44+ petabases) in the Sequence Read Archive.
+- `Logan`: Logan is an expansive genetics dataset consisting of the genome assemblies of all 27M DNA/RNA-seq data (44+ petabases) in the Sequence Read Archive.
 
 ## M
-- Monopartite network: A graph where all nodes belong to a single set or type, and edges can connect any pair of nodes within that set.
+- `Monopartite network`: A graph where all nodes belong to a single set or type, and edges can connect any pair of nodes within that set.
 
 ## N
 
-- NLP: Short for Natural Language Processing, this term denotes the subfield of AI that focuses on processing human language, with the main goal of enabling machines to understand and output regular "human-like" expressions.
+- `NLP`: Short for Natural Language Processing, this term denotes the subfield of AI that focuses on processing human language, with the main goal of enabling machines to understand and output regular "human-like" expressions.
 
 ## P
-- Palmprint: A protein sequence spanning three well-conserved sequence motifs (A, B and C) of an RdRP, including intervening variable regions. All **palmprint**s are unique, which makes them suitable to be used as a primitive for fingerprinting viruses.
+- `Palmprint`: A protein sequence spanning three well-conserved sequence motifs (A, B and C) of an RdRP, including intervening variable regions. All **palmprint**s are unique, which makes them suitable to be used as a primitive for fingerprinting viruses.
 
-- Precision: Proportion of relevant documents retrieved out of total retrieved documents.
+- `Precision`: Proportion of relevant documents retrieved out of total retrieved documents.
 
 ## R
-- RAG: Short for Retrieval-Augmented generation, an LLM architecture that can dynamically retrieve data relevant to a user query and generate outputs based on retrieved data, allowing for real-time updates to databases to be used in responses output from the model.
+- `RAG`: Short for Retrieval-Augmented generation, an LLM architecture that can dynamically retrieve data relevant to a user query and generate outputs based on retrieved data, allowing for real-time updates to databases to be used in responses output from the model.
 
-- Recall: Proportion of relevant documents retrieved out of total relevant documents.
+- `Recall`: Proportion of relevant documents retrieved out of total relevant documents.
 
-- Run: Data derived from sequencing a **library**. i.e. output from the sequencer. An **experiment** may contain more than one associated **run**s.
+- `Run`: Data derived from sequencing a **library**. i.e. output from the sequencer. An **experiment** may contain more than one associated **run**s.
 
 ## S
-- sOTU: **s**pecies-like **O**perational **T**axonomic **U**nit, inferred from clustering all **palmprint**s in groups of sequences with >90% identity. A single **palmprint** is chosen as representative for each of these groups, which is defined to be the **sOTU**.
+- `sOTU`: **s**pecies-like **O**perational **T**axonomic **U**nit, inferred from clustering all **palmprint**s in groups of sequences with >90% identity. A single **palmprint** is chosen as representative for each of these groups, which is defined to be the **sOTU**.
 
-- Spot (Artem?): (slightly different meaning on STAT?)
+- `Spot` (Artem?): (slightly different meaning on STAT?)
 
-- SRA: NCBI's **S**equence **R**ead **A**rchive, see [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
+- `SRA`: NCBI's **S**equence **R**ead **A**rchive, see [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
 
 ## U
-- Unitig: Represents a non-branching sequence in a de Bruijn assembly graph. In Logan unitigs, kmers of size k=31 are used. See more details on [Logan Unitigs here](https://github.com/IndexThePlanet/Logan/blob/main/Unitigs.md). 
+- `Unitig`: Represents a non-branching sequence in a de Bruijn assembly graph. In Logan unitigs, kmers of size k=31 are used. See more details on [Logan Unitigs here](https://github.com/IndexThePlanet/Logan/blob/main/Unitigs.md). 
 
 ## V
 
