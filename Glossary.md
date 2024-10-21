@@ -1,7 +1,11 @@
 Open Virome Project Specific Terminology
+## B
+- Bioproject: Summary of several data elements including a project's scope, materials and objectives.
 
 ## C
 - Contig: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. See more details on [Logan Contigs here](https://github.com/IndexThePlanet/Logan/blob/main/Contigs.md). A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
+
+- Community: A cluster of data within a database that is similar to each other, usually algorithmically formed. (i.e a group of nodes within a graph database that shares a property)
 
 ## E
 
@@ -18,10 +22,15 @@ Open Virome Project Specific Terminology
 - Logan: Logan is an expansive genetics dataset consisting of the genome assemblies of all 27M DNA/RNA-seq data (44+ petabases) in the Sequence Read Archive.
 
 ## P
-
 - Palmprint: A protein sequence spanning three well-conserved sequence motifs (A, B and C) of an RdRP, including intervening variable regions. All **palmprint**s are unique, which makes them suitable to be used as a primitive for fingerprinting viruses.
 
+- Precision: Proportion of relevant documents retrieved out of total retrieved documents.
+
 ## R
+- RAG: Short for Retrieval-Augmented generation, an LLM architecture that can dynamically retrieve data relevant to a user query and generate outputs based on retrieved data, allowing for real-time updates to databases to be used in responses output from the model.
+
+- Recall: Proportion of relevant documents retrieved out of total relevant documents.
+
 - Run: Data derived from sequencing a **library**. i.e. output from the sequencer. An **experiment** may contain more than one associated **run**s.
 
 ## S
