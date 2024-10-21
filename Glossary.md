@@ -40,6 +40,8 @@ Open Virome Project Specific Terminology
 ## P
 - `Palmprint`: The protein molecular barcode sequence of an RNA virus RdRp spanning three well-conserved sequence motifs A, B and C, including intervening variable regions. Each unique **palmprint** sequence has it's own numeric identifier (`u00001`), and each palmprint is a member of one "species represntative" sOTU. See: [`Defining palmprint in palmDB`](https://github.com/ababaian/palmdb/wiki/Palms)
 
+- [`Phylogenetic Network`](https://github.com/serratus-bio/open-virome/wiki/Phylogenetic-Network): TBD
+
 - `Precision`: Proportion of relevant documents retrieved out of total retrieved documents.
 
 ## R
