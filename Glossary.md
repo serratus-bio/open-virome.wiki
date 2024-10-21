@@ -52,7 +52,7 @@ Open Virome Project Specific Terminology
 ## S
 - `sOTU`: **s**pecies-like **O**perational **T**axonomic **U**nit, inferred from clustering all **palmprint**s in groups of sequences with >90% identity. A single **palmprint** is chosen as representative for each of these groups, which is defined to be the **sOTU**.
 
-- `Spot` (Artem?): (slightly different meaning on STAT?)
+- `Spot`: Operationally a synonym with a sequencing `read`. Originates from the fact that "reads" are physical spots when generating high-throughput sequencing data.
 
 - `SRA`: NCBI's **S**equence **R**ead **A**rchive, see [https://www.ncbi.nlm.nih.gov/sra/docs/](https://www.ncbi.nlm.nih.gov/sra/docs/).
 
