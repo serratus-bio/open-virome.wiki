@@ -5,7 +5,7 @@ Open Virome Project Specific Terminology
 ## C
 - Contig: A **contig**uous representation of a genomic region, usually derived from assembling a bunch of smaller sequence segments that overlap to some extent. See more details on [Logan Contigs here](https://github.com/IndexThePlanet/Logan/blob/main/Contigs.md). A **palmprint** can appear more than once in one particular **run** (after assembling), this could mean that multiple copies of the same viral sequence were present; **contig** is the proper organization level to count and differentiate them from each other.
 
-- Community: A cluster of data within a database that is similar to each other, usually algorithmically formed. (i.e a group of nodes within a graph database that shares a property)
+- Community: A cluster of data points within a database that are similar to each other, usually algorithmically formed. (i.e a group of nodes within a graph database that share a property)
 
 ## E
 
@@ -17,9 +17,15 @@ Open Virome Project Specific Terminology
 ## L
 - Library: A sequencing library, usually alludes to one particular vial(?) coming from a biological **sample** that has been prepared for sequencing. Avoid using **library** to refer to an **experiment** or a **run**; use the more appropriate term instead.
 
+- LLM: Short for Large Language Model, this term describes a machine learning model with a focus on NLP by training on massive datasets of text and generating "human-like" responses.
+
 - Location: A point in space, particularly, in the globe (we use [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84)). While this definition may seem self-evident, it's important to state that this is the term that should be used over others (e.g. **place**, **site**, **spot**) which have a different meaning in the context of this project.
 
 - Logan: Logan is an expansive genetics dataset consisting of the genome assemblies of all 27M DNA/RNA-seq data (44+ petabases) in the Sequence Read Archive.
+
+## N
+
+- NLP: Short for Natural Language Processing, this term denotes the subfield of AI that focuses on processing human language, with the main goal of enabling machines to understand and output regular "human-like" expressions.
 
 ## P
 - Palmprint: A protein sequence spanning three well-conserved sequence motifs (A, B and C) of an RdRP, including intervening variable regions. All **palmprint**s are unique, which makes them suitable to be used as a primitive for fingerprinting viruses.
