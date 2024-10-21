@@ -2,6 +2,10 @@ Open Virome Project Specific Terminology
 ## B
 - `bioProject`: A project-level summary and meta-data which is composed of one or more children bioSamples and/or runs. Meta-data includes project objectives, materials and methods, submitor and publications. See: [`bioProject Database`](https://www.ncbi.nlm.nih.gov/books/NBK169438/)
 - `bioSample`: A distinct "biological sample" entity as defined in the bioSample Metadata database. bioSamples are assigned membership to one or more parent bioProject. Each bioSample can have one or more sequences (GenBank) or runs (Sequence Read Archive) associated with it. See: [`bioSample Database`](https://www.ncbi.nlm.nih.gov/books/NBK169436/)
+
+![NCBI Ecosystem](https://github.com/user-attachments/assets/fd62cdbf-02da-45d9-911b-44dddf9c2566)
+
+
 - `Bipartite network`: A graph where nodes are split into two distinct sets (U and V), and edges only link nodes from one set to the other. In other words, every edge connects a node in set U to a node in set V, with no connections within the same set.
 
 ## C
