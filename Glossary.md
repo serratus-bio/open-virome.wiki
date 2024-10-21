@@ -38,7 +38,7 @@ Open Virome Project Specific Terminology
 - `NLP`: Short for Natural Language Processing, this term denotes the subfield of AI that focuses on processing human language, with the main goal of enabling machines to understand and output regular "human-like" expressions.
 
 ## P
-- `Palmprint`: A protein sequence spanning three well-conserved sequence motifs (A, B and C) of an RdRP, including intervening variable regions. All **palmprint**s are unique, which makes them suitable to be used as a primitive for fingerprinting viruses.
+- `Palmprint`: The protein molecular barcode sequence of an RNA virus RdRp spanning three well-conserved sequence motifs A, B and C, including intervening variable regions. Each unique **palmprint** sequence has it's own numeric identifier (`u00001`), and each palmprint is a member of one "species represntative" sOTU. See: [`Defining palmprint in palmDB`](https://github.com/ababaian/palmdb/wiki/Palms)
 
 - `Precision`: Proportion of relevant documents retrieved out of total retrieved documents.
 
