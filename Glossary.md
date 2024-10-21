@@ -13,8 +13,9 @@ Open Virome Project Specific Terminology
 - Experiment (under the context of SRA, someone?): ...
 
 ## H
+- Heterogenous network: a graph with more than one *type* of node and/or edge. This means that nodes and edge have different sets of features, likely with different encodings and dimensions.
 - Hit: This term is almost never an appropriate choice as least ambiguous ones exist in the glossary. If that is not the case, feel free to add a new entry here.
-
+- Homogenous network: A homogeneous network is a graph where all nodes and edges are of the same *type*. In particular, all nodes and edges have the same feature encoding and dimension.
 ## L
 - Library: A sequencing library, usually alludes to one particular vial(?) coming from a biological **sample** that has been prepared for sequencing. Avoid using **library** to refer to an **experiment** or a **run**; use the more appropriate term instead.
 
