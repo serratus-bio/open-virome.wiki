@@ -52,7 +52,7 @@ Open Virome Project Specific Terminology
 
 - `Recall`: Proportion of relevant documents retrieved out of total relevant documents.
 
-- `Run`: Data derived from sequencing a **library**. i.e. output from the sequencer. An **experiment** may contain more than one associated **run**s.
+- `Run`: The term in the SRA referring to a specific DNA/RNA sequencing dataset, and is an atomic-unit by which Open Virome is organized. Note: One biological sample may be sequenced many times (contain multiple runs). Run's are identified by it's **Accession**, which is of the form "SRRnnnnnn", "ERRnnnnnn", or "DRRnnnnnn".
 
 ## S
 - `sOTU`: **s**pecies-like **O**perational **T**axonomic **U**nit, inferred from clustering all **palmprint**s in groups of sequences with >90% identity. A single **palmprint** is chosen as representative for each of these groups, which is defined to be the **sOTU**.
