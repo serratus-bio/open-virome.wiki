@@ -48,6 +48,8 @@ Open Virome Project Specific Terminology
 ## R
 - `RAG`: Short for Retrieval-Augmented generation, an LLM architecture that can dynamically retrieve data relevant to a user query and generate outputs based on retrieved data, allowing for real-time updates to databases to be used in responses output from the model.
 
+- `RdRp`: RNA-Dependent RNA Polymerase is a gene and protein which is universally shared among RNA viruses. We use a sub-sequence of the RdRp protein sequence called the `palmprint`, as a molecular barcode to organize/categorize all RNA viruses. See: [What is RdRP?](https://github.com/ababaian/palmdb/wiki/RdRp)
+
 - `Recall`: Proportion of relevant documents retrieved out of total relevant documents.
 
 - `Run`: Data derived from sequencing a **library**. i.e. output from the sequencer. An **experiment** may contain more than one associated **run**s.
