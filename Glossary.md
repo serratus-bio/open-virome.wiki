@@ -1,4 +1,6 @@
 Open Virome Project Specific Terminology
+## A
+- `Accession`: Unique and persistent identifiers used in various tables/databases to refer to a specific dataset or object.
 
 ## B
 - `bioProject`: A project-level summary and meta-data which is composed of one or more children bioSamples and/or runs. Meta-data includes project objectives, materials and methods, submitor and publications. See: [`bioProject Database`](https://www.ncbi.nlm.nih.gov/books/NBK169438/)
