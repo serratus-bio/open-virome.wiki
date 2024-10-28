@@ -48,7 +48,7 @@ Open Virome Project Specific Terminology
 - `Precision`: Proportion of relevant documents retrieved out of total retrieved documents.
 
 ## R
-- [`RAG`](https://en.wikipedia.org/wiki/Retrieval-augmented_generation): Short for Retrieval-Augmented generation, an LLM architecture that can dynamically retrieve data relevant to a user query and generate outputs based on retrieved data, allowing for real-time updates to databases to be used in responses output from the model.
+- `RAG`: Short for Retrieval-Augmented generation, an LLM architecture that can dynamically retrieve data relevant to a user query and generate outputs based on retrieved data, allowing for real-time updates to databases to be used in responses output from the model. See, [`Wikipedia`](https://en.wikipedia.org/wiki/Retrieval-augmented_generation).
 
 - `RdRp`: RNA-Dependent RNA Polymerase is a gene and protein which is universally shared among RNA viruses. We use a sub-sequence of the RdRp protein sequence called the `palmprint`, as a molecular barcode to organize/categorize all RNA viruses. See: [What is RdRP?](https://github.com/ababaian/palmdb/wiki/RdRp)
 
