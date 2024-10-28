@@ -3,8 +3,8 @@ Open Virome Project Specific Terminology
 - `Accession`: Unique and persistent identifiers used in various tables/databases to refer to a specific dataset or object.
 
 ## B
-- `bioProject`: A project-level summary and meta-data which is composed of one or more children bioSamples and/or runs. Meta-data includes project objectives, materials and methods, submitor and publications. See: [`bioProject Database`](https://www.ncbi.nlm.nih.gov/books/NBK169438/)
-- `bioSample`: A distinct "biological sample" entity as defined in the bioSample Metadata database. bioSamples are assigned membership to one or more parent bioProject. Each bioSample can have one or more sequences (GenBank) or runs (Sequence Read Archive) associated with it. See: [`bioSample Database`](https://www.ncbi.nlm.nih.gov/books/NBK169436/)
+- `BioProject`: A project-level summary and meta-data which is composed of one or more children bioSamples and/or runs. Meta-data includes project objectives, materials and methods, submitor and publications. See: [`bioProject Database`](https://www.ncbi.nlm.nih.gov/books/NBK169438/)
+- `BioSample`: A distinct "biological sample" entity as defined in the bioSample Metadata database. bioSamples are assigned membership to one or more parent bioProject. Each bioSample can have one or more sequences (GenBank) or runs (Sequence Read Archive) associated with it. See: [`bioSample Database`](https://www.ncbi.nlm.nih.gov/books/NBK169436/)
 
 ![NCBI Ecosystem](https://github.com/user-attachments/assets/fd62cdbf-02da-45d9-911b-44dddf9c2566)
 
