@@ -10,6 +10,7 @@
 - [[Phylogenetic Network]]
 - [[Taxonomy Network]]
 - [[Tissue Network]]
+- [[Disease Network]]
 - [[Hypervirome]]
 
 ### Open Virome (Web)
