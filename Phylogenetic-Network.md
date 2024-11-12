@@ -12,3 +12,14 @@ A `pnet` is represented as a weighted undirected, monopartite graph where:
 
 ![Eimeria Virome Pnet](https://github.com/user-attachments/assets/3c28410c-2ad1-48d3-992a-6ad3dbd92235)
 * Example `Eimeria pnet` *
+
+## Summary stats
+
+Total number of `sOTU` nodes: **513,176**
+
+Total number of `Palmprint` nodes: **562,283**
+
+Total number of sOTU `SEQUENCE_SIMILARITY` relationships: **26,341,751**
+
+Total number of SRA `HAS_SOTU` relationships: **8,687,315**
+
