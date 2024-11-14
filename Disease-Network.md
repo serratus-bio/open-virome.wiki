@@ -23,7 +23,7 @@ Total number of `HAS_DISEASE_METADATA` relationships: **525,032**
 
 ## Communities
 
-In the monopartite disease network, x disease nodes (6511/6569) form a connected component and the remaining x disease nodes are isolated.
+In the monopartite disease network, 14,172 disease nodes form a connected component with no isolated nodes.
 
 Visualizing the entire network with a force-directed layout shows naturally forming communities of closely related disease terms. We can use hierarchical community detection algorithms to reduce the number of labels during a feature engineering step. 
 
