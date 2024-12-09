@@ -1,4 +1,4 @@
-> [!CAUTION]
+> [!WARNING]  
 > This feature and its documentation is still under development and may contain incorrect information. Please report any issues you run into on our [github page](https://github.com/serratus-bio/open-virome/issues/new/choose)
 
 ## Responsible AI
