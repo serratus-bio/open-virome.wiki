@@ -16,6 +16,12 @@ The initial safety mechanisms in place are [content filters](https://learn.micro
 
 The primary function of a RAG system is to constrain a pretrained LLM to a given knowledge base. Along with including grounding instructions in a prompt, we apply a [groundedness detection](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/groundedness) content filter policy to annotate and block LLM responses that do not refer to documents provided from our SRA-virus knowledge base.
 
+### Security
+
+Bot detection
+
+WAF
+
 
 ## Applications
 
