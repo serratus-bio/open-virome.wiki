@@ -22,6 +22,7 @@ Bot detection
 
 WAF
 
+Rate limits
 
 ## Applications
 
