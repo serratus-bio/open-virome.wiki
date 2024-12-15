@@ -12,6 +12,7 @@
 - [[Tissue Network]]
 - [[Disease Network]]
 - [[Hypervirome]]
+- [[GraphRAG]]
 
 ### Open Virome (Web)
 - [[Query Builder]]
