@@ -20,16 +20,20 @@ For a more detailed overview of GraphRAG, you can refer to [Microsoft's release 
 The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data. Instead of using an LLM to identify entities and relationships, we use curated ontologies to extract "principal component" entities and relationships to create our knowledge graph. Additionally, instead of using an LLM to generate claims and covariates, we use MWAS to generate significant associations between viral palmprint reads and metadata terms, which are used to generate hypotheses.
 
 
+<p align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/c7d95b47-e2a0-4c02-b9ea-8e2172178c2e" />
+</p>
+
+
+
 ### Ontology ETL
 
 Our knowledge graph was constructed using various well-maintained ontologies (i.e. [NCBI Taxonomy](https://github.com/serratus-bio/open-virome/wiki/Taxonomy-Network), [sOTU Phylogeny](https://github.com/serratus-bio/open-virome/wiki/Phylogenetic-Network), [Brenda Tissue Ontology](https://github.com/serratus-bio/open-virome/wiki/Tissue-Network), [Human Disease Ontology](https://github.com/serratus-bio/open-virome/wiki/Disease-Network), etc.) instead of relying on LLMs to directly parse entities and relationships.
 This reduces the number of false positives produced by an LLM and also provides a strategy for [entity resolution](https://neo4j.com/developer-blog/global-graphrag-neo4j-langchain/#Entity%20Resolution) since the ontology includes synonym mappings for entities and entity-entity similarity relationships which is used in the community clustering process.
 
-
 <p align="center">
-<img width="1000" src="https://github.com/user-attachments/assets/c7d95b47-e2a0-4c02-b9ea-8e2172178c2e" />
+<img width="1000" src="https://github.com/user-attachments/assets/93b3385f-abd5-44a3-a80a-0d2f89b87cfa" />
 </p>
-
 
 ### Virome clustering
 
