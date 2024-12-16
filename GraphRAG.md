@@ -8,16 +8,15 @@ At query time, community summaries are used to produce intermediate answers to a
 Intermediate answers are then ranked and aggregated into a final global response, which was shown to outperform naive RAG systems in the examined benchmarks.
 Although more computationally expensive, the GraphRAG algorithm follows a MapReduce pattern and can take advantage of parallelized calls to lightweight distilled LLMs (like gpt4o-mini).
 
-For a more detailed overview of GraphRAG, you can refer to [Microsoft's release notes](https://microsoft.github.io/graphrag/) and this popular [Medium blog](https://medium.com/@zilliz_learn/graphrag-explained-enhancing-rag-with-knowledge-graphs-3312065f99e1).
 
+For a more detailed overview of GraphRAG, you can refer to [Microsoft's release notes](https://microsoft.github.io/graphrag/) and this popular [Medium blog](https://medium.com/@zilliz_learn/graphrag-explained-enhancing-rag-with-knowledge-graphs-3312065f99e1).
 
 <p align="center">
 <img width="800" src="https://github.com/user-attachments/assets/02339e05-5f9d-49d7-9963-815486d148a0"/>
 </p>
 
 
-
-The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data. Instead of using an LLM to identify entities and relationships, we use curated ontologies to extract "principal component" entities and relationships to create our knowledge graph. Aside from metadata, we detect organisms using sequence data with palmscan and STAT. Additionally, instead of using an LLM to generate claims and covariates, we use MWAS to identify significant associations between viral palmprint reads and metadata terms, which may be used to generate hypotheses or explanations.
+The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data. Instead of using an LLM to identify entities and relationships, we use curated ontologies to extract entities and relationships which form the  "principal components" of our niche representations. Aside from metadata, we use sequence data to detect viruses with palmscan and other organisms with STAT. Additionally, instead of using an LLM to generate claims and covariates as is done in the original GraphRAG paper, we use MWAS to identify statistically significant associations between viral palmprint reads and metadata terms, which may be used to generate hypotheses or explanations.
 
 
 <p align="center">
