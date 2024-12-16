@@ -15,13 +15,13 @@ For a more detailed overview of GraphRAG, you can refer to [Microsoft's release 
 <img width="1000" src="https://github.com/user-attachments/assets/c7d95b47-e2a0-4c02-b9ea-8e2172178c2e" />
 </p>
 
-#### Ontology ETL
+### Ontology ETL
 
 Our knowledge graph was constructed using various well-maintained ontologies (i.e. [NCBI Taxonomy](https://github.com/serratus-bio/open-virome/wiki/Taxonomy-Network), [sOTU Phylogeny](https://github.com/serratus-bio/open-virome/wiki/Phylogenetic-Network), [Brenda Tissue Ontology](https://github.com/serratus-bio/open-virome/wiki/Tissue-Network), [Human Disease Ontology](https://github.com/serratus-bio/open-virome/wiki/Disease-Network), etc.) instead of relying on LLMs to directly parse entities and relationships.
 This reduces the number of false positives produced by an LLM and also provides a strategy for [entity resolution](https://neo4j.com/developer-blog/global-graphrag-neo4j-langchain/#Entity%20Resolution) since the ontology includes synonym mappings for entities and entity-entity similarity relationships which is used in the community clustering process.
 
 
-#### Virome clustering
+### Virome clustering
 
 We use the [weighted Leiden algorithm](https://neo4j.com/docs/graph-data-science/current/algorithms/leiden/) on the full heterogenous network to create communities.
 The Leiden algorithm provides parameters that can be used to control the number of resulting clusters and their size distributions.
@@ -29,14 +29,14 @@ This introduces a tradeoff between speed and accuracy, since having more communi
 Conversely, having fewer clusters will be faster to query but causes information loss in outliers during the summarization process.
 Overall, the clustering process and the summarization prompts are the main contributor to performance (both latency and accuracy).
 
-#### Evaluations
+### Evaluations
 
 - Retrievals: create benchmark with various types of questions and expected top k filters.
 - Grounding: detect hallucinated filters, invalid filters, inaccurate filters (compare to all possible valid vs actual).
 - Safety: create benchmark of extreme to medium risk questions.
 
 
-#### Grounding in sequence data
+### Grounding in sequence data
 
 The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data.
 
