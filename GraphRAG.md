@@ -1,1 +1,57 @@
-[placeholder]
+### RAG Review
+
+Retrieval-augmented generation (RAG) is an approach to augment LLM generated text using data retrieved from a knowledge base to provide specialized responses and prevent hallucinations.
+Initial approaches to RAG systems relied on vector embeddings to encode and search for documents most relevant to a user's query.
+This approach is fast, but a substantial amount of relational and structural content is lost when documents are reduced to vector representations.
+To mitigate this, GraphRAG encodes documents into graph structures which can be clustered into communities and summarized with an LLM.
+At query time, community summaries are used to produce intermediate answers to a user's prompt.
+Intermediate answers are then ranked and aggregated into a final global response, which was shown to outperform naive RAG systems in the examined benchmarks.
+Although more computationally expensive, the GraphRAG algorithm follows a MapReduce pattern and can take advantage of parallelized calls to lightweight distilled LLMs (like gpt4o-mini).
+
+For a more detailed overview of GraphRAG, you can refer to [Microsoft's release notes](https://microsoft.github.io/graphrag/) and this popular [Medium blog](https://medium.com/@zilliz_learn/graphrag-explained-enhancing-rag-with-knowledge-graphs-3312065f99e1).
+
+
+<p align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/c7d95b47-e2a0-4c02-b9ea-8e2172178c2e" />
+</p>
+
+#### Ontology ETL
+
+Our knowledge graph was constructed using various well-maintained ontologies (i.e. [NCBI Taxonomy](https://github.com/serratus-bio/open-virome/wiki/Taxonomy-Network), [sOTU Phylogeny](https://github.com/serratus-bio/open-virome/wiki/Phylogenetic-Network), [Brenda Tissue Ontology](https://github.com/serratus-bio/open-virome/wiki/Tissue-Network), [Human Disease Ontology](https://github.com/serratus-bio/open-virome/wiki/Disease-Network), etc.) instead of relying on LLMs to directly parse entities and relationships.
+This reduces the number of false positives produced by an LLM and also provides a strategy for [entity resolution](https://neo4j.com/developer-blog/global-graphrag-neo4j-langchain/#Entity%20Resolution) since the ontology includes synonym mappings for entities and entity-entity similarity relationships which is used in the community clustering process.
+
+
+#### Virome clustering
+
+We use the [weighted Leiden algorithm](https://neo4j.com/docs/graph-data-science/current/algorithms/leiden/) on the full heterogenous network to create communities.
+The Leiden algorithm provides parameters that can be used to control the number of resulting clusters and their size distributions.
+This introduces a tradeoff between speed and accuracy, since having more communities with smaller sizes would conserve more details but will take longer to query.
+Conversely, having fewer clusters will be faster to query but causes information loss in outliers during the summarization process.
+Overall, the clustering process and the summarization prompts are the main contributor to performance (both latency and accuracy).
+
+#### Evaluations
+
+- Retrievals: create benchmark with various types of questions and expected top k filters.
+- Grounding: detect hallucinated filters, invalid filters, inaccurate filters (compare to all possible valid vs actual).
+- Safety: create benchmark of extreme to medium risk questions.
+
+
+#### Grounding in sequence data
+
+The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data.
+
+Viruses extracted from sequence
+
+MWAS signficant metadata to viral abundance assocations used instead of LLM-inferred covariates or claims as done in original paper.
+
+
+### Future research
+
+- **GNN Clustering**: We can train a GNN to learn more specific virus embeddings and KNN clusters for viromes. sOTUs are assigned features using the metadata ontologies that they are associated with in the SRA dataset. The GNN uses these features to predict sOTU co-occurrence relationships in a semi-supervised task.
+
+<p align="center">
+<img width="1000"src="https://github.com/user-attachments/assets/0c43308e-de42-45da-84d0-6beb4b754e1c" />
+</p>
+
+
+- **STAT GraphRAG**: It's possible to expand this architecture to include the entire SRA (not just the runs with viruses) and use STAT organisms + Metadata as the edges that are clustered on. Removing PalmDB edges and context would make the responses less steered toward virus related responses, though we can still use palmprints and STAT organisms for safety-related checks. MWAS results could be computed using kmer abundance instead of using palmprint reads. Some consideration would be needed for selecting a taxonomic rank and kmer threshold to use for STAT, otherwise storing the graph and the computed number of clusters may become intractable. [Fast GraphRAG](https://github.com/circlemind-ai/fast-graphrag) may resolve some of these issues.
