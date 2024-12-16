@@ -1,6 +1,6 @@
 
-> [!CAUTION]
-> This feature is still under developement and may contain incorrect information. Please report any bugs or issues you run into on our [issues page](https://github.com/serratus-bio/open-virome/issues/new/choose).
+> [!WARNING]
+> This feature is still under development and may contain incorrect information. Please report any bugs or issues you run into on our [issues page](https://github.com/serratus-bio/open-virome/issues/new/choose).
 
 ## Responsible AI
 
@@ -41,9 +41,9 @@ Given an association between viral palmprint read abundance and a metadata term 
 ### Models
 
 1. The GraphRAG system uses `gpt-4o-mini` to generate cluster summaries offline and for querying cluster summaries as they are submitted. This takes advantage of the cheap and fast capabilities of the distilled model. 
-1. The final step of aggregating and consolidating responses from the various clusters is done by the `gpt-4o` model. This model is slightly slower and more expensive, but handles interpreting bulk context well (better than CoT models like o1).
+1. The final step of aggregating and consolidating responses from the various clusters is done by the `gpt-4o` model. This model is slightly slower and more expensive, but handles interpreting bulk context well (better than chain-of-thought models like o1).
 1. `gpt-4o` is used for generating summaries, which also require summarizing large amounts of context data.
-1. `o1` is used for generating MWAS hypotheses, which don't include a substantial amount of context and takes advantage of the Chain of Thought reasoning capabilities of the model.
+1. `o1` is used for generating MWAS hypotheses, which don't include a substantial amount of context and takes advantage of the CoT reasoning capabilities of the model.
 
 ### Temperature
 
