@@ -17,13 +17,12 @@ For a more detailed overview of GraphRAG, you can refer to [Microsoft's release 
 
 
 
-The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data. Instead of using an LLM to identify entities and relationships, we use curated ontologies to extract "principal component" entities and relationships to create our knowledge graph. Additionally, instead of using an LLM to generate claims and covariates, we use MWAS to generate significant associations between viral palmprint reads and metadata terms, which are used to generate hypotheses.
+The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data. Instead of using an LLM to identify entities and relationships, we use curated ontologies to extract "principal component" entities and relationships to create our knowledge graph. Aside from metadata, we detect organisms using sequence data with palmscan and STAT. Additionally, instead of using an LLM to generate claims and covariates, we use MWAS to identify significant associations between viral palmprint reads and metadata terms, which may be used to generate hypotheses or explanations.
 
 
 <p align="center">
 <img width="1000" src="https://github.com/user-attachments/assets/c7d95b47-e2a0-4c02-b9ea-8e2172178c2e" />
 </p>
-
 
 
 ### Ontology ETL
