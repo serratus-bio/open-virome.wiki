@@ -7,7 +7,9 @@
 - [Redux Toolkit](https://redux-toolkit.js.org/) is used for managing global app state and managing API queries
 - [Apache Echarts](https://echarts.apache.org/en/index.html) is used for bar, scatter, and histogram plots
 - [CytoscapeJS](https://js.cytoscape.org/) is used for network plots
+- [MapLibre](https://maplibre.org/) is used for displaying the map component.
 - [Material UI](https://mui.com/material-ui/) is used for other UI components
+
 
 ### API
 
