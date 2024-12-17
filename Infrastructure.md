@@ -28,7 +28,7 @@ The [API workflow](https://github.com/serratus-bio/open-virome/blob/main/.github
 
 ### Knowledge graph
 
-[Neo4j community edition](https://aws.amazon.com/marketplace/seller-profile?id=23ec694a-d2af-4641-b4d3-b7201ab2f5f9) is deployed with an [AWS Cloudformation](https://aws.amazon.com/cloudformation/) stack. More details can be found in the [virus-knowledge-graph](https://github.com/serratus-bio/virus-knowledge-graph) repo. Knowledge graph backups are stored in the [serratus-graph bucket](https://us-east-1.console.aws.amazon.com/s3/buckets/serratus-graph?region=us-east-1&bucketType=general&tab=objects)
+[Neo4j community edition](https://aws.amazon.com/marketplace/seller-profile?id=23ec694a-d2af-4641-b4d3-b7201ab2f5f9) is deployed with an [AWS Cloudformation](https://aws.amazon.com/cloudformation/) stack. The knowledge graph is generally used for cluster related functionality, i.e.  aggregating a local neighbourhood. More details can be found in the [virus-knowledge-graph](https://github.com/serratus-bio/virus-knowledge-graph) repo. Knowledge graph backups are stored in the [serratus-graph bucket](https://us-east-1.console.aws.amazon.com/s3/buckets/serratus-graph?region=us-east-1&bucketType=general&tab=objects)
 
 ### PostgreSQL database
 
