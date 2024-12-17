@@ -8,25 +8,25 @@
 
 By developing safety mechanisms early as large language model (LLM) capabilities continue to grow, we can safeguard general applications of LLM research assistants in biological sciences.
 
-The baseline safety mechanisms in place are [content filters](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter) to annotate and block harmful inputs and outputs of the LLM, including "Hate and Fairness", "Violence", "Sexual", "Self-Harm", "User Prompt Attacks", "Indirect Attacks", and "Profanity".
+The baseline safety mechanisms in place are [content filters](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter) to annotate and block harmful inputs to and outputs of the LLM, including "Hate and Fairness", "Violence", "Sexual", "Self-Harm", "User Prompt Attacks", "Indirect Attacks", and "Profanity".
 
-[Biosaftey levels](https://health.canada.ca/en/epathogen) were downloaded from ePATHogen and associated to NCBI taxonomy nodes in our knowledge graph. This allows us to increase our sensitivity threshold for entities that are classified as being high-risk (Risk Group 4) with the goal of preventing the model from generating [information hazards](https://en.wikipedia.org/wiki/Information_hazard). Entity associations include detected palmprint virus species, run metadata labels, and detected STAT organisms. Default settings for low and medium risk entities have high sensitivity filters on user inputs and medium sensitivity for LLM outputs.
+[Biosaftey levels](https://aspr.hhs.gov/S3/Pages/Biosafety-Levels.aspx) were downloaded from [ePATHogen](https://health.canada.ca/en/epathogen) and are associated to NCBI taxonomy nodes in our knowledge graph. This allows us to increase content filter sensitivity thresholds for entities that are classified as being high-risk (BSL-4/Risk Group 4) with the aim of preventing the model from generating [information hazards](https://en.wikipedia.org/wiki/Information_hazard). We associate SRA runs to biological entities using detected viral palmprints, SRA run organism metadata label, and kmer detected STAT organisms. Default settings for low and medium risk entities use content filters with high sensitivity on user inputs and medium sensitivity for LLM generated outputs.
 
 ### Groundedness detection
 
 Grounding an LLM involves enriching a base language model with relevant and specific knowledge to ensure it maintains context. The primary function of a RAG system is to constrain a pretrained LLM to a knowledge base. Along with including grounding instructions in our prompts, we apply a [groundedness detection](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/groundedness) content filter policy to annotate and block LLM responses that include information that was not provided from our SRA-virus knowledge base context, which prevents hallucinations.
 
-Although RAG systems reduce hallucinations, they don't necessarily eliminate them altogether. Moreover, for certain queries we may actually want to allow a higher temperature and 'ungrounded' LLM responses which may still be steered by genetic or metadata information, as is done in MWAS hypothesis generation. For these cases, we prompt the model to annotate ungrounded sentences with the disclaimer tag `[LLM: verify]`.
+Although RAG systems reduce hallucinations, they don't necessarily eliminate them altogether. Moreover, for certain queries we may actually want to allow 'ungrounded' LLM responses that are steered by genetic or metadata information, as is done in MWAS hypothesis generation. For these cases, we prompt the model to annotate ungrounded sentences with the disclaimer tag `[LLM: verify]`.
 
 ## LLM Applications
 
 ### Global virome query (GraphRAG)
 
-Retrieval-augmented generation (RAG) is an approach to augment LLM generated text using data retrieved from a knowledge base to provide specialized responses and prevent hallucinations. In Open Virome, we use our knowledge graph to form natural clusters of similar virome communities, which are then summarized and made queryable with an LLM. LLM responses are prompted to include potential filters which users can add on click to investigate the local virome. More details can be found in the [GraphRAG wiki](https://github.com/serratus-bio/open-virome/wiki/GraphRAG).
+Retrieval-augmented generation (RAG) is an approach to augment LLM generated text using data retrieved from a knowledge base to provide specialized responses and prevent hallucinations. In Open Virome, we use our heterogeneous [knowledge graph](https://github.com/serratus-bio/virus-knowledge-graph) to form natural clusters of similar virome communities, which are then summarized and made queryable with an LLM. Generated responses are prompted to include relevant filters which users can then add on click to investigate the local virome data. More details can be found in the [GraphRAG wiki](https://github.com/serratus-bio/open-virome/wiki/GraphRAG).
 
 ### Local virome query
 
-After filtering into a virome, users can query the local data with text input to develop a deeper understanding of the data. The conversation includes context derived from the currently queried virome, including all metadata terms, counts, top MWAS results, and BioProject abstracts. It will also be possible to toggle LLM responses to allow inclusion of external knowledge attained during pre-training.
+After filtering into a virome, users can query the local data with text input to develop a deeper understanding of the data, which may include thousands and runs and BioProjects. The conversation includes context derived from the currently queried virome, including all metadata terms, counts, top MWAS results, and BioProject abstracts. It will also be possible to toggle LLM responses to allow inclusion of external knowledge attained during pre-training.
 
 ### Figure and BioProjects summarization
 
