@@ -2,8 +2,7 @@
 
 ### UI
 
-- The main web app framework is [React 18](https://react.dev/blog/2022/03/29/react-v18)
-  - [Create React App](https://create-react-app.dev/) is used for bundling. Ideally we should migrate this to Vue or NextJS
+- The main web app framework is [React 18](https://react.dev/blog/2022/03/29/react-v18). [Create React App](https://create-react-app.dev/) is used for bundling. Ideally we should migrate this to Vue or NextJS
 - [Redux Toolkit](https://redux-toolkit.js.org/) is used for managing global app state and managing API queries
 - [Apache Echarts](https://echarts.apache.org/en/index.html) is used for bar, scatter, and histogram plots
 - [CytoscapeJS](https://js.cytoscape.org/) is used for network plots
