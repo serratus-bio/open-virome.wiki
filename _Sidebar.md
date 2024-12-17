@@ -18,8 +18,10 @@
 - [[Query Builder]]
 - [[LLM Integration]]
 - [[Run Module]] (*WIP*)
-- [[Host Module]] (*WIP*) 
+- [[Virome Module]] (*WIP*)
 - [[Ecology Module]] (*WIP*)
+- [[Host Module]] (*WIP*) 
+- [[Infrastructure]]
 
 ### Reference
 - **[CONTRIBUTING.md](../blob/master/CONTRIBUTING.md)**
