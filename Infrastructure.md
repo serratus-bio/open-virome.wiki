@@ -12,8 +12,8 @@
 
 ### API
 
-- NodeJS is used as the base server
-- The deployed API uses [AWS Lambda](https://aws.amazon.com/lambda/) and [API Gateway](https://aws.amazon.com/api-gateway/)
+- [NodeJS](https://nodejs.org/en) is used as the base server
+- [AWS Lambda](https://aws.amazon.com/lambda/) and [API Gateway](https://aws.amazon.com/api-gateway/) is used for serving the API. 
 - [AWS Serverless Express](https://www.npmjs.com/package/aws-serverless-express) is used to support running the API locally as well as compiling and starting the API on AWS Lambda
 
 ## Deployments
