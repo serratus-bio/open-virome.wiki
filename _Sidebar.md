@@ -18,7 +18,7 @@
 - [[Query Builder]]
 - [[LLM Integration]]
 - [[Run Module]]
-- [[Virome Module]] (*WIP*)
+- [[Virome Module]]
 - [[Ecology Module]] (*WIP*)
 - [[Host Module]] (*WIP*) 
 - [[Infrastructure]]
