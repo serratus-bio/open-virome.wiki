@@ -36,5 +36,7 @@ The app uses the [Logan PSQL](https://github.com/serratus-bio/logan-backend) dat
 
 ### CDN: S3 Bucket
 
-- Bundled Webapp resources are served from the [open-virome-webapp bucket](https://us-east-1.console.aws.amazon.com/s3/buckets/open-virome-webapp?region=us-east-1&bucketType=general&tab=objects)
-- Pre-computed MWAS results are retrieved from the [serratus-mwas bucket](https://us-east-1.console.aws.amazon.com/s3/buckets/serratus-mwas?region=us-east-1&bucketType=general&tab=objects)
+Bundled Webapp resources are served from the [open-virome-webapp bucket](https://us-east-1.console.aws.amazon.com/s3/buckets/open-virome-webapp?region=us-east-1&bucketType=general&tab=objects)
+
+
+Pre-computed MWAS results are retrieved from the [serratus-mwas bucket](https://us-east-1.console.aws.amazon.com/s3/buckets/serratus-mwas?region=us-east-1&bucketType=general&tab=objects)
