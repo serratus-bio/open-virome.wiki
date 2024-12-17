@@ -17,7 +17,7 @@
 ### Open Virome (Web)
 - [[Query Builder]]
 - [[LLM Integration]]
-- [[Run Module]] (*WIP*)
+- [[Run Module]]
 - [[Virome Module]] (*WIP*)
 - [[Ecology Module]] (*WIP*)
 - [[Host Module]] (*WIP*) 
