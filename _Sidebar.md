@@ -19,8 +19,8 @@
 - [[LLM Integration]]
 - [[Run Module]]
 - [[Virome Module]]
-- [[Ecology Module]] (*WIP*)
-- [[Host Module]] (*WIP*) 
+- [[Ecology Module]]
+- [[Host Module]]
 - [[Infrastructure]]
 
 ### Reference
