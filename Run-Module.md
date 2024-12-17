@@ -1,4 +1,4 @@
-The SRA module encapsulates metadata associated with the SRA Run and BioProject. Optional metadata included with SRA BioSamples are presented in other modules. 
+The SRA Run module encapsulates mandatory metadata fields associated with the SRA Run and BioProject. Optional metadata included with SRA BioSamples are presented in other modules. 
 
 ## Run Label
 
