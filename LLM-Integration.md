@@ -20,7 +20,7 @@ Although RAG systems reduce hallucinations, they don't necessarily eliminate the
 
 <p align="center">
   <img width="800" src="https://github.com/user-attachments/assets/9c767eb5-175b-4b4e-a9d8-27da04becb57"/>
-  ([source](https://www.thetechplatform.com/post/content-filtering-in-azure-openai-services-ensuring-safe-and-appropriate-content))
+  <a href="https://www.thetechplatform.com/post/content-filtering-in-azure-openai-services-ensuring-safe-and-appropriate-content">img source</a>
 </p>
 
 ## LLM Applications
