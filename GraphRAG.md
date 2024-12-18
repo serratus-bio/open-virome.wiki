@@ -13,6 +13,7 @@ For a more detailed overview of GraphRAG, you can refer to [Microsoft's release 
 
 <p align="center">
 <img width="800" src="https://github.com/user-attachments/assets/02339e05-5f9d-49d7-9963-815486d148a0"/>
+<a href="https://arxiv.org/pdf/2404.16130">img source</a>
 </p>
 
 
