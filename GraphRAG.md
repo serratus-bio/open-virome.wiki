@@ -17,7 +17,12 @@ For a more detailed overview of GraphRAG, you can refer to [Microsoft's release 
 </p>
 
 
-The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data. Instead of using an LLM to identify entities and relationships, we use curated ontologies to extract entities and relationships which form the  "principal components" of our niche representations. Aside from metadata, we use sequence data to detect viruses with palmscan and other organisms with STAT. Additionally, instead of using an LLM to generate claims and covariates as is done in the original GraphRAG paper, we use MWAS to identify statistically significant associations between viral palmprint reads and metadata terms, which may be used to generate hypotheses or explanations.
+
+
+### Ontology ETL
+
+
+The Open Virome GraphRAG system makes some modifications to the original solution to take advantage of properties in our data. Instead of using an LLM to identify entities and relationships, we use curated ontologies to extract entities and relationships which form the  "principal components" of our niche representations. Aside from only relying only on metadata, we use sequence data to detect viruses with palmscan and detect other organisms with STAT. Additionally, instead of using an LLM to generate claims and covariates as is done in the original GraphRAG paper, we use MWAS to identify statistically significant associations between viral palmprint reads and metadata terms, which may be used to generate hypotheses or explanations.
 
 
 <p align="center">
@@ -25,14 +30,22 @@ The Open Virome GraphRAG system makes some modifications to the original solutio
 </p>
 
 
-### Ontology ETL
-
-Our knowledge graph was constructed using various well-maintained ontologies (i.e. [NCBI Taxonomy](https://github.com/serratus-bio/open-virome/wiki/Taxonomy-Network), [sOTU Phylogeny](https://github.com/serratus-bio/open-virome/wiki/Phylogenetic-Network), [Brenda Tissue Ontology](https://github.com/serratus-bio/open-virome/wiki/Tissue-Network), [Human Disease Ontology](https://github.com/serratus-bio/open-virome/wiki/Disease-Network), etc.) instead of relying on LLMs to directly parse entities and relationships.
+Our knowledge graph was constructed using various well-maintained ontologies (i.e. [NCBI Taxonomy](https://github.com/serratus-bio/open-virome/wiki/Taxonomy-Network), [sOTU Phylogeny](https://github.com/serratus-bio/open-virome/wiki/Phylogenetic-Network), [Brenda Tissue Ontology](https://github.com/serratus-bio/open-virome/wiki/Tissue-Network), [Human Disease Ontology](https://github.com/serratus-bio/open-virome/wiki/Disease-Network)).
 This reduces the number of false positives produced by an LLM and also provides a strategy for [entity resolution](https://neo4j.com/developer-blog/global-graphrag-neo4j-langchain/#Entity%20Resolution) since the ontology includes synonym mappings for entities and entity-entity similarity relationships which is used in the community clustering process.
 
 <p align="center">
 <img width="1000" src="https://github.com/user-attachments/assets/93b3385f-abd5-44a3-a80a-0d2f89b87cfa" />
 </p>
+
+
+### Grounding with sequence data
+
+[placeholder]
+
+Viruses extracted from sequence
+
+MWAS signficant metadata to viral abundance assocations used instead of LLM-inferred covariates or claims as done in original paper.
+
 
 ### Virome clustering
 
@@ -42,18 +55,17 @@ This introduces a trade off between speed and accuracy, since having more commun
 Conversely, having fewer clusters will be faster to query but causes information loss in outliers during the summarization process.
 Overall, the clustering process and the summarization prompts are the main contributor to performance (both latency and accuracy).
 
+### Virome LLM summarizations
+
+[placeholder]
+
 ### Evaluations
+
+[placeholder]
 
 - Retrievals: create benchmark with various types of questions and expected top k filters.
 - Grounding: detect hallucinated filters, invalid filters, inaccurate filters (compare to all possible valid vs actual).
 - Safety: create benchmark of extreme to medium risk questions.
-
-
-### Grounding in sequence data
-
-Viruses extracted from sequence
-
-MWAS signficant metadata to viral abundance assocations used instead of LLM-inferred covariates or claims as done in original paper.
 
 
 ### Future research
