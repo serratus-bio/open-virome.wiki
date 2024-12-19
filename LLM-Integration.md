@@ -38,11 +38,11 @@ After filtering into a virome, users can query the local data with text input to
 
 ### Figure and BioProjects summarization
 
-An LLM is used to summarize the aggregated metadata and research project abstracts associated with a virome being queried. These summaries are displayed in the app as wiki-like captions, associated with a module or with the plots within the module. The summaries are also used to provide context for ***local virome queries***, and the prompts are used for generating summaries of the unsupervised clusters in ***global virome queries***.
+An LLM is used to summarize the aggregated metadata and research project abstracts associated with a virome being queried. These summaries are displayed in the app as wiki-like captions, associated with a module or with the plots within the module. The summaries are also used to provide context for *local virome queries*, and the prompts are used for generating summaries of the unsupervised clusters in *global virome queries*.
 
 ### MWAS hypothesis generation
 
-Given an association between viral palmprint read abundance and a metadata term from an [MWAS](https://github.com/declanlim/mwas/) significance test, an LLM is prompted to use contextual BioProjects to propose a hypothesis that explains the fold change. The MWAS data and top hypotheses are also used to provide context for ***local virome queries*** as well as in summaries for ***GraphRAG global search***.
+Given an association between viral palmprint read abundance and a metadata term from an [MWAS](https://github.com/declanlim/mwas/) significance test, an LLM is prompted to use contextual BioProjects to propose a hypothesis that explains the fold change. The MWAS data and top hypotheses are also used to provide context for *local virome queries* as well as in summaries for *GraphRAG global search*.
 
 ## LLM configurations
 
