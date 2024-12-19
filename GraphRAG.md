@@ -24,20 +24,18 @@ For a more detailed overview of GraphRAG, you can refer to [Microsoft's release 
 
 
 The Open Virome GraphRAG system makes some modifications to the original indexing and extraction steps that take advantage of properties in our data. 
-Our knowledge graph was constructed using various well-maintained ontologies (i.e. [NCBI Taxonomy](https://github.com/serratus-bio/open-virome/wiki/Taxonomy-Network), [sOTU Phylogeny](https://github.com/serratus-bio/open-virome/wiki/Phylogenetic-Network), [Brenda Tissue Ontology](https://github.com/serratus-bio/open-virome/wiki/Tissue-Network), [Human Disease Ontology](https://github.com/serratus-bio/open-virome/wiki/Disease-Network)).
+Our knowledge graph was constructed using various well-maintained ontologies (i.e. [NCBI Taxonomy](https://github.com/serratus-bio/open-virome/wiki/Taxonomy-Network), [sOTU Phylogeny](https://github.com/serratus-bio/open-virome/wiki/Phylogenetic-Network), [Brenda Tissue Ontology](https://github.com/serratus-bio/open-virome/wiki/Tissue-Network), [Human Disease Ontology](https://github.com/serratus-bio/open-virome/wiki/Disease-Network)). Instead of using an LLM to identify entities and relationships, we use curated biological ontologies to extract entities and relationships which form the "principal components" of our virome networks. 
 
 <p align="center">
 <img width="1000" src="https://github.com/user-attachments/assets/f8c631b2-f1d9-4bd5-a0ec-e45e2b78a981" />
 </p>
 
 
-
-Instead of using an LLM to identify entities and relationships, we use curated biological ontologies to extract entities and relationships which form the "principal components" of our virome/niche representations. Aside from only relying only on metadata, we also use sequence data to detect viruses with palmscan and detect other organisms with STAT. This approach reduces the number of false positives that may be produced by an LLM and also provides a strategy for [entity resolution](https://neo4j.com/developer-blog/global-graphrag-neo4j-langchain/#Entity%20Resolution) since the ontology includes synonym mappings for entities and entity-entity similarity relationships which is used in the community clustering process.
+Aside from relying only on user submitted metadata, we use sequence data to detect viruses with palmscan and detect other organisms with STAT. This approach reduces the number of false positives that may be produced by an LLM and also provides a strategy for [entity resolution](https://neo4j.com/developer-blog/global-graphrag-neo4j-langchain/#Entity%20Resolution) since the ontology includes synonym mappings for entities and entity-entity similarity relationships which is used in the community clustering process.
 
 <p align="center">
 <img width="1000" src="https://github.com/user-attachments/assets/c7d95b47-e2a0-4c02-b9ea-8e2172178c2e" />
 </p>
-
 
 
 ### Grounding with sequence data
