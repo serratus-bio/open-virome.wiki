@@ -73,7 +73,7 @@ Overall, the clustering process and the summarization prompts are the main contr
 
 ### Future research
 
-- **GNN Clustering**: We can train a GNN to learn more specific virus embeddings and KNN clusters for viromes. sOTUs are assigned features using the metadata ontologies that they are associated with in the SRA dataset. The GNN uses these features to predict sOTU co-occurrence relationships in a semi-supervised task.
+- **GNN Clustering**: We can train a GNN to learn more specific virus embeddings and KNN clusters for viromes. sOTUs are assigned features using the metadata ontologies that they are associated with in the SRA dataset. The GNN uses these features to predict sOTU co-occurrence relationships in a semi-supervised link prediction task.
 
 <p align="center">
 <img width="1000"src="https://github.com/user-attachments/assets/0c43308e-de42-45da-84d0-6beb4b754e1c" />
