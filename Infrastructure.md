@@ -24,7 +24,7 @@ The [frontend workflow](https://github.com/serratus-bio/open-virome/blob/main/.g
 
 The [API workflow](https://github.com/serratus-bio/open-virome/blob/main/.github/workflows/deploy-api.yaml) installs all packages, creates .env file with secrets, builds nodejs server, and deploys to an AWS lambda function. This workflow is only run when changes are made to the `/api` directory.
 
-## Data sources
+## API data sources
 
 ### Knowledge graph
 
