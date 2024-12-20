@@ -19,7 +19,7 @@ Grounding an LLM involves enriching a base language model with relevant and spec
 Although RAG systems reduce hallucinations, they don't necessarily eliminate them altogether. Moreover, for certain queries we may actually want to allow 'ungrounded' LLM responses that are steered by genetic or metadata information, as is done in MWAS hypothesis generation. For these cases, we prompt the model to annotate ungrounded sentences with the disclaimer tag `[LLM: verify]`.
 
 <p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/16b17e8a-2416-49ff-bcfd-8fa1afa0417e"/>
+  <img width="800" src="https://github.com/user-attachments/assets/17adf203-8916-49a6-9c96-acfa41fc324b"/>
 </p>
 
 
