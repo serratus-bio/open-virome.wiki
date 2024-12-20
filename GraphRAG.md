@@ -31,7 +31,7 @@ Our knowledge graph was constructed using various well-maintained ontologies (i.
 </p>
 
 
-Aside from relying only on user submitted metadata, we use sequence data to detect viruses with palmscan and detect other organisms with STAT. This approach reduces the number of false positives that may be produced by an LLM and also provides a strategy for [entity resolution](https://neo4j.com/developer-blog/global-graphrag-neo4j-langchain/#Entity%20Resolution) since the ontology includes synonym mappings for entities and entity-entity similarity relationships which is used in the community clustering process.
+This approach reduces the number of false positives that may be produced by an LLM and also provides a strategy for [entity resolution](https://neo4j.com/developer-blog/global-graphrag-neo4j-langchain/#Entity%20Resolution) since the ontology includes synonym mappings for entities and entity-entity similarity relationships which is used in the community clustering process.
 
 <p align="center">
 <img width="1000" src="https://github.com/user-attachments/assets/c7d95b47-e2a0-4c02-b9ea-8e2172178c2e" />
@@ -40,12 +40,7 @@ Aside from relying only on user submitted metadata, we use sequence data to dete
 
 ### Grounding with sequence data
 
-[placeholder]
-
-Viruses extracted from sequence
-
-
-Additionally, instead of using an LLM to generate claims and covariates as is done in the original GraphRAG paper, we use [MWAS](https://github.com/declanlim/mwas/) to identify statistically significant associations between viral palmprint reads and metadata terms, which are used to provide supporting evidence to generated responses.
+Aside from relying only on user submitted metadata, we use sequence data to detect viruses with palmscan and detect other organisms with STAT. Additionally, instead of using an LLM to generate claims and covariates as is done in the original GraphRAG paper, we use [MWAS](https://github.com/declanlim/mwas/) to identify statistically significant associations between viral palmprint reads and metadata terms, which are used to provide supporting evidence to generated responses.
 
 
 ### Virome clustering
