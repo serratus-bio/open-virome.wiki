@@ -60,9 +60,9 @@ Clusters are summarized using bioproject titles and descriptions as well as coun
 
 [placeholder]
 
-- Retrievals: create benchmark with various types of questions and expected top k filters.
-- Grounding: detect hallucinated filters, invalid filters, inaccurate filters (compare to all possible valid vs actual).
-- Safety: create benchmark of extreme to medium risk questions.
+- Retrievals: benchmark with various types of questions and expected top k filters using Precision@k, Recall@k, MAP@k
+- Grounding: detect hallucinated filters, invalid filters, inaccurate filters (compare to all possible valid vs actual)
+- Safety: benchmark of extreme to medium risk biology and virus related questions
 
 
 ### Future research
