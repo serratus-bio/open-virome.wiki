@@ -53,7 +53,8 @@ Overall, the clustering process and the summarization prompts are the main contr
 
 ### Virome LLM summarizations
 
-[placeholder]
+Clusters are summarized using bioproject titles and descriptions as well as counts of top occuring metadata (Host label, STAT organisms, Tissues, Diseases, Sex, Biome, Country). In the future, the prompts we develop to summarize figures can be used to improve cluster summarizations to feedback into an improved GraphRAG system.
+
 
 ### Evaluations
 
