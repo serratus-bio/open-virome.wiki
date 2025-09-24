@@ -4,6 +4,7 @@
 - [OpenVirome.com](https://openvirome.com)
 - [Open Virome web repository](https://github.com/serratus-bio/open-virome)
 - [`open.viromeR` R package](https://github.com/ababaian/open.viromeR)
+- [Open Virome MCP repository](https://github.com/serratus-bio/open-virome-mcp)
 
 ### Graph Structures
 - [[Virome]]
